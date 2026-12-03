@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:03:35.104073+00:00",
+  "generated_at": "2026-12-03T05:35:23.002406+00:00",
   "universe": "full_backtester_universe",
   "universe_size": 1495,
   "skipped": [],
@@ -5516,12 +5516,12 @@
     },
     {
       "symbol": "HEG.NS",
-      "close": 331.8,
+      "close": 376.9,
       "high_52w": 739.25,
-      "pct_from_high": -55.12,
+      "pct_from_high": -49.02,
       "low_52w": 198.78,
-      "pct_from_low": 66.92,
-      "date": "2026-12-01"
+      "pct_from_low": 89.61,
+      "date": "2026-12-02"
     },
     {
       "symbol": "HEIDELBERG.NS",
@@ -5885,12 +5885,12 @@
     },
     {
       "symbol": "ICICIPRULI.NS",
-      "close": 492.2,
+      "close": 488.9,
       "high_52w": 522.35,
-      "pct_from_high": -5.77,
+      "pct_from_high": -6.4,
       "low_52w": 407.0,
-      "pct_from_low": 20.93,
-      "date": "2026-12-01"
+      "pct_from_low": 20.12,
+      "date": "2026-12-02"
     },
     {
       "symbol": "ICIL.NS",
@@ -9728,12 +9728,12 @@
     },
     {
       "symbol": "PGINVIT.NS",
-      "close": 102.59,
+      "close": 100.78,
       "high_52w": 104.94,
-      "pct_from_high": -2.24,
+      "pct_from_high": -3.96,
       "low_52w": 77.71,
-      "pct_from_low": 32.02,
-      "date": "2026-12-01"
+      "pct_from_low": 29.69,
+      "date": "2026-12-02"
     },
     {
       "symbol": "PHOENIXLTD.NS",
@@ -14417,6 +14417,12 @@
       "date": "2026-12-02"
     },
     {
+      "symbol": "HEG.NS",
+      "close": 376.9,
+      "rsi14": 77.2,
+      "date": "2026-12-02"
+    },
+    {
       "symbol": "IGIL.NS",
       "close": 493.75,
       "rsi14": 77.1,
@@ -14727,12 +14733,6 @@
       "close": 1050.2,
       "rsi14": 70.1,
       "date": "2026-12-02"
-    },
-    {
-      "symbol": "HEG.NS",
-      "close": 331.8,
-      "rsi14": 70.0,
-      "date": "2026-12-01"
     }
   ],
   "rsi_oversold": [
@@ -18142,9 +18142,9 @@
     },
     {
       "symbol": "HEG.NS",
-      "close": 331.8,
-      "rsi14": 70.0,
-      "date": "2026-12-01"
+      "close": 376.9,
+      "rsi14": 77.2,
+      "date": "2026-12-02"
     },
     {
       "symbol": "HEIDELBERG.NS",
@@ -18388,9 +18388,9 @@
     },
     {
       "symbol": "ICICIPRULI.NS",
-      "close": 492.2,
-      "rsi14": 68.8,
-      "date": "2026-12-01"
+      "close": 488.9,
+      "rsi14": 66.5,
+      "date": "2026-12-02"
     },
     {
       "symbol": "ICIL.NS",
@@ -20950,9 +20950,9 @@
     },
     {
       "symbol": "PGINVIT.NS",
-      "close": 102.59,
-      "rsi14": 49.2,
-      "date": "2026-12-01"
+      "close": 100.78,
+      "rsi14": 36.9,
+      "date": "2026-12-02"
     },
     {
       "symbol": "PHOENIXLTD.NS",
