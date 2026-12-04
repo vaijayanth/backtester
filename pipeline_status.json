@@ -1,6 +1,6 @@
 {
-  "last_run_started_utc": "2026-12-04T19:20:12.918643+00:00",
-  "last_run_finished_utc": "2026-12-04T19:23:44.043770+00:00",
+  "last_run_started_utc": "2026-12-04T19:51:38.164301+00:00",
+  "last_run_finished_utc": "2026-12-04T19:58:54.544011+00:00",
   "latest_trading_date": "2026-12-03",
   "newest_date_any_symbol": "2026-12-04",
   "symbols_behind_newest_date": 1493,
@@ -23,8 +23,8 @@
   "pending": 0,
   "incremental": {
     "attempted": 1420,
-    "updated": 23,
-    "unchanged": 1397,
+    "updated": 0,
+    "unchanged": 1420,
     "failed": 0
   },
   "full_refresh": {
