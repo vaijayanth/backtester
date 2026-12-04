@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-04T06:21:45.052560+00:00",
+  "generated_at": "2026-12-04T19:23:56.736482+00:00",
   "as_of_date": "2026-12-03",
-  "newest_date_any_symbol": "2026-12-03",
-  "symbols_behind_as_of": 24,
+  "newest_date_any_symbol": "2026-12-04",
+  "symbols_behind_as_of": 1,
   "universe_size": 1495,
   "pulse": {
     "counted": 1453,
-    "above_ema50": 621,
-    "above_ema50_pct": 42.74,
-    "above_ema200": 622,
-    "above_ema200_pct": 42.81,
+    "above_ema50": 620,
+    "above_ema50_pct": 42.67,
+    "above_ema200": 621,
+    "above_ema200_pct": 42.74,
     "above_both": 478,
     "above_both_pct": 32.9,
-    "below_both": 688,
-    "below_both_pct": 47.35
+    "below_both": 690,
+    "below_both_pct": 47.49
   },
   "breadth_trend": [
     {
@@ -12468,8 +12468,13 @@
     },
     {
       "date": "2026-12-03",
-      "above_ema50_pct": 42.86,
-      "above_ema200_pct": 42.49
+      "above_ema50_pct": 42.67,
+      "above_ema200_pct": 42.74
+    },
+    {
+      "date": "2026-12-04",
+      "above_ema50_pct": 100.0,
+      "above_ema200_pct": 100.0
     }
   ]
 }
