@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:51:27.710265+00:00",
+  "generated_at": "2026-12-04T03:36:27.396005+00:00",
   "threshold_pct": 10.0,
   "universe": "nse_fno",
   "universe_size": 213,
@@ -4235,52 +4235,45 @@
     },
     {
       "symbol": "SUNPHARMA.NS",
-      "month": "2016-11",
-      "return_pct": 5.0,
-      "status": "Win",
-      "rsi_at_start": null
-    },
-    {
-      "symbol": "SUNPHARMA.NS",
       "month": "2016-12",
-      "return_pct": -11.24,
+      "return_pct": -12.74,
       "status": "Loose",
-      "rsi_at_start": 66.8
+      "rsi_at_start": null
     },
     {
       "symbol": "SUNPHARMA.NS",
       "month": "2017-01",
       "return_pct": -0.24,
       "status": "Win",
-      "rsi_at_start": 45.8
+      "rsi_at_start": 34.2
     },
     {
       "symbol": "SUNPHARMA.NS",
       "month": "2017-02",
       "return_pct": 7.61,
       "status": "Win",
-      "rsi_at_start": 41.6
+      "rsi_at_start": 38.1
     },
     {
       "symbol": "SUNPHARMA.NS",
       "month": "2017-03",
       "return_pct": 1.04,
       "status": "Win",
-      "rsi_at_start": 64.6
+      "rsi_at_start": 63.9
     },
     {
       "symbol": "SUNPHARMA.NS",
       "month": "2017-04",
       "return_pct": -6.79,
       "status": "Win",
-      "rsi_at_start": 52.7
+      "rsi_at_start": 52.5
     },
     {
       "symbol": "SUNPHARMA.NS",
       "month": "2017-05",
       "return_pct": -21.92,
       "status": "Loose",
-      "rsi_at_start": 32.3
+      "rsi_at_start": 32.2
     },
     {
       "symbol": "SUNPHARMA.NS",
@@ -46263,38 +46256,31 @@
     },
     {
       "symbol": "TRENT.NS",
-      "month": "2016-11",
-      "return_pct": -9.87,
-      "status": "Win",
-      "rsi_at_start": null
-    },
-    {
-      "symbol": "TRENT.NS",
       "month": "2016-12",
-      "return_pct": 8.97,
-      "status": "Win",
-      "rsi_at_start": 28.5
+      "return_pct": 11.46,
+      "status": "Loose",
+      "rsi_at_start": null
     },
     {
       "symbol": "TRENT.NS",
       "month": "2017-01",
       "return_pct": 16.46,
       "status": "Loose",
-      "rsi_at_start": 58.1
+      "rsi_at_start": 54.7
     },
     {
       "symbol": "TRENT.NS",
       "month": "2017-02",
       "return_pct": 2.34,
       "status": "Win",
-      "rsi_at_start": 67.5
+      "rsi_at_start": 67.4
     },
     {
       "symbol": "TRENT.NS",
       "month": "2017-03",
       "return_pct": 8.11,
       "status": "Win",
-      "rsi_at_start": 55.1
+      "rsi_at_start": 55.0
     },
     {
       "symbol": "TRENT.NS",
@@ -85169,38 +85155,31 @@
     },
     {
       "symbol": "GAIL.NS",
-      "month": "2016-11",
-      "return_pct": -0.22,
+      "month": "2016-12",
+      "return_pct": 1.73,
       "status": "Win",
       "rsi_at_start": null
-    },
-    {
-      "symbol": "GAIL.NS",
-      "month": "2016-12",
-      "return_pct": 3.1,
-      "status": "Win",
-      "rsi_at_start": 56.6
     },
     {
       "symbol": "GAIL.NS",
       "month": "2017-01",
       "return_pct": 6.4,
       "status": "Win",
-      "rsi_at_start": 55.8
+      "rsi_at_start": 56.4
     },
     {
       "symbol": "GAIL.NS",
       "month": "2017-02",
       "return_pct": 12.01,
       "status": "Loose",
-      "rsi_at_start": 66.8
+      "rsi_at_start": 67.2
     },
     {
       "symbol": "GAIL.NS",
       "month": "2017-03",
       "return_pct": -2.98,
       "status": "Win",
-      "rsi_at_start": 60.6
+      "rsi_at_start": 60.7
     },
     {
       "symbol": "GAIL.NS",
@@ -162324,13 +162303,6 @@
       "win_pct": 83.3
     },
     {
-      "symbol": "SUNPHARMA.NS",
-      "win": 100,
-      "loose": 21,
-      "total": 121,
-      "win_pct": 82.6
-    },
-    {
       "symbol": "BAJAJ-AUTO.NS",
       "win": 100,
       "loose": 21,
@@ -162350,6 +162322,13 @@
       "loose": 21,
       "total": 121,
       "win_pct": 82.6
+    },
+    {
+      "symbol": "SUNPHARMA.NS",
+      "win": 99,
+      "loose": 21,
+      "total": 120,
+      "win_pct": 82.5
     },
     {
       "symbol": "TATACONSUM.NS",
@@ -162478,18 +162457,18 @@
       "win_pct": 79.3
     },
     {
-      "symbol": "GAIL.NS",
+      "symbol": "LUPIN.NS",
       "win": 96,
       "loose": 25,
       "total": 121,
       "win_pct": 79.3
     },
     {
-      "symbol": "LUPIN.NS",
-      "win": 96,
+      "symbol": "GAIL.NS",
+      "win": 95,
       "loose": 25,
-      "total": 121,
-      "win_pct": 79.3
+      "total": 120,
+      "win_pct": 79.2
     },
     {
       "symbol": "VMM.NS",
@@ -163010,13 +162989,6 @@
       "win_pct": 68.8
     },
     {
-      "symbol": "TRENT.NS",
-      "win": 83,
-      "loose": 38,
-      "total": 121,
-      "win_pct": 68.6
-    },
-    {
       "symbol": "BLUESTARCO.NS",
       "win": 83,
       "loose": 38,
@@ -163057,6 +163029,13 @@
       "loose": 36,
       "total": 111,
       "win_pct": 67.6
+    },
+    {
+      "symbol": "TRENT.NS",
+      "win": 81,
+      "loose": 39,
+      "total": 120,
+      "win_pct": 67.5
     },
     {
       "symbol": "IDFCFIRSTB.NS",
@@ -163566,15 +163545,15 @@
   "monthly_aggregate": [
     {
       "month": "2016-11",
-      "win_count": 117,
+      "win_count": 114,
       "loose_count": 20,
-      "final_impression": 97
+      "final_impression": 94
     },
     {
       "month": "2016-12",
-      "win_count": 138,
-      "loose_count": 19,
-      "final_impression": 119
+      "win_count": 137,
+      "loose_count": 20,
+      "final_impression": 117
     },
     {
       "month": "2017-01",
