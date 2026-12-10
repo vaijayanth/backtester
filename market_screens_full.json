@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:47:14.654193+00:00",
+  "generated_at": "2026-12-10T04:30:22.651812+00:00",
   "universe": "full_backtester_universe",
   "universe_size": 1495,
   "skipped": [],
@@ -5723,12 +5723,12 @@
     },
     {
       "symbol": "HEG.NS",
-      "close": 372.3,
+      "close": 369.45,
       "high_52w": 739.25,
-      "pct_from_high": -49.64,
+      "pct_from_high": -50.02,
       "low_52w": 198.78,
-      "pct_from_low": 87.29,
-      "date": "2026-12-08"
+      "pct_from_low": 85.86,
+      "date": "2026-12-09"
     },
     {
       "symbol": "HEIDELBERG.NS",
@@ -6092,12 +6092,12 @@
     },
     {
       "symbol": "ICICIPRULI.NS",
-      "close": 467.0,
+      "close": 462.5,
       "high_52w": 522.35,
-      "pct_from_high": -10.6,
+      "pct_from_high": -11.46,
       "low_52w": 407.0,
-      "pct_from_low": 14.74,
-      "date": "2026-12-08"
+      "pct_from_low": 13.64,
+      "date": "2026-12-09"
     },
     {
       "symbol": "ICIL.NS",
@@ -9413,12 +9413,12 @@
     },
     {
       "symbol": "NXST.NS",
-      "close": 161.01,
+      "close": 161.99,
       "high_52w": 166.43,
-      "pct_from_high": -3.26,
+      "pct_from_high": -2.67,
       "low_52w": 144.29,
-      "pct_from_low": 11.59,
-      "date": "2026-12-08"
+      "pct_from_low": 12.27,
+      "date": "2026-12-09"
     },
     {
       "symbol": "NYKAA.NS",
@@ -12113,11 +12113,11 @@
     },
     {
       "symbol": "SPAL.NS",
-      "close": 984.0,
+      "close": 196.8,
       "high_52w": 1175.27,
-      "pct_from_high": -16.27,
-      "low_52w": 607.13,
-      "pct_from_low": 62.07,
+      "pct_from_high": -83.25,
+      "low_52w": 196.8,
+      "pct_from_low": 0.0,
       "date": "2026-12-09"
     },
     {
@@ -15008,12 +15008,6 @@
       "date": "2026-12-09"
     },
     {
-      "symbol": "HEG.NS",
-      "close": 372.3,
-      "rsi14": 71.2,
-      "date": "2026-12-08"
-    },
-    {
       "symbol": "ICRA.NS",
       "close": 4711.3,
       "rsi14": 71.1,
@@ -15080,6 +15074,12 @@
       "date": "2026-12-09"
     },
     {
+      "symbol": "HEG.NS",
+      "close": 369.45,
+      "rsi14": 70.0,
+      "date": "2026-12-09"
+    },
+    {
       "symbol": "LAURUSLABS.NS",
       "close": 2715.5,
       "rsi14": 70.0,
@@ -15091,6 +15091,12 @@
       "symbol": "INTERARCH.NS",
       "close": 303.0,
       "rsi14": 11.1,
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "SPAL.NS",
+      "close": 196.8,
+      "rsi14": 14.7,
       "date": "2026-12-09"
     },
     {
@@ -18559,9 +18565,9 @@
     },
     {
       "symbol": "HEG.NS",
-      "close": 372.3,
-      "rsi14": 71.2,
-      "date": "2026-12-08"
+      "close": 369.45,
+      "rsi14": 70.0,
+      "date": "2026-12-09"
     },
     {
       "symbol": "HEIDELBERG.NS",
@@ -18805,9 +18811,9 @@
     },
     {
       "symbol": "ICICIPRULI.NS",
-      "close": 467.0,
-      "rsi14": 52.7,
-      "date": "2026-12-08"
+      "close": 462.5,
+      "rsi14": 50.0,
+      "date": "2026-12-09"
     },
     {
       "symbol": "ICIL.NS",
@@ -21019,9 +21025,9 @@
     },
     {
       "symbol": "NXST.NS",
-      "close": 161.01,
-      "rsi14": 52.7,
-      "date": "2026-12-08"
+      "close": 161.99,
+      "rsi14": 55.7,
+      "date": "2026-12-09"
     },
     {
       "symbol": "NYKAA.NS",
@@ -22819,8 +22825,8 @@
     },
     {
       "symbol": "SPAL.NS",
-      "close": 984.0,
-      "rsi14": 59.3,
+      "close": 196.8,
+      "rsi14": 14.7,
       "date": "2026-12-09"
     },
     {
