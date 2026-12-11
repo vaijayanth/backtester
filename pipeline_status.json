@@ -1,31 +1,30 @@
 {
-  "last_run_started_utc": "2026-12-11T07:14:01.312222+00:00",
-  "last_run_finished_utc": "2026-12-11T07:17:18.385733+00:00",
+  "last_run_started_utc": "2026-12-11T18:35:04.655487+00:00",
+  "last_run_finished_utc": "2026-12-11T18:40:17.304021+00:00",
   "latest_trading_date": "2026-12-10",
   "newest_date_any_symbol": "2026-12-11",
-  "symbols_behind_newest_date": 831,
+  "symbols_behind_newest_date": 835,
   "last_date_coverage": {
-    "2026-12-10": 806,
-    "2026-12-11": 664,
-    "2026-12-09": 24,
+    "2026-12-10": 834,
+    "2026-12-11": 665,
     "2026-11-23": 1
   },
   "guards": {
-    "protected_valid_rows": 0,
-    "null_rows_ignored_benign": 0,
+    "protected_valid_rows": 663,
+    "null_rows_ignored_benign": 726,
     "interior_invalid_dropped": 0,
-    "stored_rows_restored": 45,
-    "symbols_protected": 45,
+    "stored_rows_restored": 0,
+    "symbols_protected": 0,
     "carry_skipped_basis_mismatch": 0
   },
-  "universe_size": 1541,
-  "validated": 1495,
+  "universe_size": 1546,
+  "validated": 1500,
   "failed": 42,
   "pending": 0,
   "incremental": {
     "attempted": 1418,
-    "updated": 0,
-    "unchanged": 1418,
+    "updated": 23,
+    "unchanged": 1395,
     "failed": 0
   },
   "full_refresh": {
@@ -37,8 +36,8 @@
     "ended_in_outage_mode": false
   },
   "catchup": {
-    "attempted": 0,
-    "validated": 0,
+    "attempted": 5,
+    "validated": 5,
     "failed": 0
   }
 }
