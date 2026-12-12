@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:22:44.190901+00:00",
+  "generated_at": "2026-12-12T03:40:45.428777+00:00",
   "universe": "full_backtester_universe",
   "universe_size": 1500,
   "skipped": [],
@@ -441,8 +441,8 @@
       "close": 938.5,
       "high_52w": 943.0,
       "pct_from_high": -0.48,
-      "low_52w": 711.4,
-      "pct_from_low": 31.92,
+      "low_52w": 707.42,
+      "pct_from_low": 32.67,
       "date": "2026-12-10"
     },
     {
@@ -702,8 +702,8 @@
     {
       "symbol": "ABLBL.NS",
       "close": 78.95,
-      "high_52w": 128.47,
-      "pct_from_high": -38.54,
+      "high_52w": 131.54,
+      "pct_from_high": -39.98,
       "low_52w": 69.68,
       "pct_from_low": 13.3,
       "date": "2026-12-11"
@@ -2223,8 +2223,8 @@
     {
       "symbol": "BGRENERGY.NS",
       "close": 328.1,
-      "high_52w": 410.9,
-      "pct_from_high": -20.15,
+      "high_52w": 416.0,
+      "pct_from_high": -21.13,
       "low_52w": 221.15,
       "pct_from_low": 48.36,
       "date": "2026-12-11"
@@ -4113,8 +4113,8 @@
     {
       "symbol": "EPIGRAL.NS",
       "close": 986.15,
-      "high_52w": 1465.46,
-      "pct_from_high": -32.71,
+      "high_52w": 1468.85,
+      "pct_from_high": -32.86,
       "low_52w": 806.96,
       "pct_from_low": 22.21,
       "date": "2026-12-11"
@@ -5094,8 +5094,8 @@
     {
       "symbol": "GREENPANEL.NS",
       "close": 157.88,
-      "high_52w": 239.2,
-      "pct_from_high": -34.0,
+      "high_52w": 240.69,
+      "pct_from_high": -34.41,
       "low_52w": 124.5,
       "pct_from_low": 26.81,
       "date": "2026-12-11"
@@ -8030,8 +8030,8 @@
       "close": 938.5,
       "high_52w": 943.0,
       "pct_from_high": -0.48,
-      "low_52w": 711.4,
-      "pct_from_low": 31.92,
+      "low_52w": 707.42,
+      "pct_from_low": 32.67,
       "date": "2026-12-10"
     },
     {
@@ -8414,12 +8414,12 @@
     },
     {
       "symbol": "MONARCH.NS",
-      "close": 314.35,
+      "close": 311.9,
       "high_52w": 396.59,
-      "pct_from_high": -20.74,
+      "pct_from_high": -21.35,
       "low_52w": 241.88,
-      "pct_from_low": 29.96,
-      "date": "2026-12-10"
+      "pct_from_low": 28.95,
+      "date": "2026-12-11"
     },
     {
       "symbol": "MONTECARLO.NS",
@@ -11711,8 +11711,8 @@
       "close": 4465.2,
       "high_52w": 6825.5,
       "pct_from_high": -34.58,
-      "low_52w": 3351.03,
-      "pct_from_low": 33.25,
+      "low_52w": 3352.71,
+      "pct_from_low": 33.18,
       "date": "2026-12-10"
     },
     {
@@ -11799,10 +11799,10 @@
     {
       "symbol": "SONATSOFTW.NS",
       "close": 230.7,
-      "high_52w": 364.79,
-      "pct_from_high": -36.76,
-      "low_52w": 205.99,
-      "pct_from_low": 12.0,
+      "high_52w": 363.01,
+      "pct_from_high": -36.45,
+      "low_52w": 204.98,
+      "pct_from_low": 12.55,
       "date": "2026-12-10"
     },
     {
@@ -12627,10 +12627,10 @@
     {
       "symbol": "TECHM.NS",
       "close": 947.8,
-      "high_52w": 1831.0,
-      "pct_from_high": -48.24,
-      "low_52w": 896.0,
-      "pct_from_low": 5.78,
+      "high_52w": 963.05,
+      "pct_from_high": -1.58,
+      "low_52w": 643.66,
+      "pct_from_low": 47.25,
       "date": "2026-12-10"
     },
     {
@@ -14668,12 +14668,6 @@
       "date": "2026-12-10"
     },
     {
-      "symbol": "TECHM.NS",
-      "close": 947.8,
-      "rsi14": 22.8,
-      "date": "2026-12-10"
-    },
-    {
       "symbol": "ARIHANTSUP.NS",
       "close": 175.72,
       "rsi14": 23.5,
@@ -14740,16 +14734,16 @@
       "date": "2026-12-10"
     },
     {
-      "symbol": "VSTTILLERS.NS",
-      "close": 3298.0,
-      "rsi14": 27.7,
-      "date": "2026-12-10"
-    },
-    {
       "symbol": "DIVGIITTS.NS",
       "close": 720.15,
       "rsi14": 27.8,
       "date": "2026-12-11"
+    },
+    {
+      "symbol": "VSTTILLERS.NS",
+      "close": 3298.0,
+      "rsi14": 27.9,
+      "date": "2026-12-10"
     },
     {
       "symbol": "MEDIASSIST.NS",
@@ -14794,6 +14788,12 @@
       "date": "2026-12-11"
     },
     {
+      "symbol": "MONARCH.NS",
+      "close": 311.9,
+      "rsi14": 28.8,
+      "date": "2026-12-11"
+    },
+    {
       "symbol": "OCCLLTD.NS",
       "close": 129.37,
       "rsi14": 28.8,
@@ -14826,12 +14826,6 @@
     {
       "symbol": "ORIANA.NS",
       "close": 186.15,
-      "rsi14": 29.7,
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "UJJIVANSFB.NS",
-      "close": 52.22,
       "rsi14": 29.7,
       "date": "2026-12-10"
     },
@@ -14876,7 +14870,7 @@
     {
       "symbol": "AARON.NS",
       "close": 139.29,
-      "rsi14": 58.7,
+      "rsi14": 58.8,
       "date": "2026-12-10"
     },
     {
@@ -14942,7 +14936,7 @@
     {
       "symbol": "ABLBL.NS",
       "close": 78.95,
-      "rsi14": 53.6,
+      "rsi14": 53.8,
       "date": "2026-12-11"
     },
     {
@@ -15812,7 +15806,7 @@
     {
       "symbol": "BANCOINDIA.NS",
       "close": 695.55,
-      "rsi14": 58.1,
+      "rsi14": 59.3,
       "date": "2026-12-11"
     },
     {
@@ -15848,7 +15842,7 @@
     {
       "symbol": "BATAINDIA.NS",
       "close": 598.95,
-      "rsi14": 34.5,
+      "rsi14": 34.6,
       "date": "2026-12-11"
     },
     {
@@ -15872,7 +15866,7 @@
     {
       "symbol": "BBTC.NS",
       "close": 1314.2,
-      "rsi14": 53.7,
+      "rsi14": 53.8,
       "date": "2026-12-10"
     },
     {
@@ -15956,7 +15950,7 @@
     {
       "symbol": "BGRENERGY.NS",
       "close": 328.1,
-      "rsi14": 61.5,
+      "rsi14": 61.6,
       "date": "2026-12-11"
     },
     {
@@ -16010,7 +16004,7 @@
     {
       "symbol": "BHARTIARTL.NS",
       "close": 2000.0,
-      "rsi14": 41.6,
+      "rsi14": 42.0,
       "date": "2026-12-11"
     },
     {
@@ -16166,7 +16160,7 @@
     {
       "symbol": "BPCL.NS",
       "close": 295.8,
-      "rsi14": 44.8,
+      "rsi14": 45.1,
       "date": "2026-12-11"
     },
     {
@@ -16370,7 +16364,7 @@
     {
       "symbol": "CENTURYPLY.NS",
       "close": 622.3,
-      "rsi14": 37.0,
+      "rsi14": 37.1,
       "date": "2026-12-11"
     },
     {
@@ -16676,7 +16670,7 @@
     {
       "symbol": "CYIENTDLM.NS",
       "close": 871.8,
-      "rsi14": 56.5,
+      "rsi14": 56.3,
       "date": "2026-12-11"
     },
     {
@@ -16880,7 +16874,7 @@
     {
       "symbol": "DIGITIDE.NS",
       "close": 58.24,
-      "rsi14": 38.9,
+      "rsi14": 38.8,
       "date": "2026-12-11"
     },
     {
@@ -17180,7 +17174,7 @@
     {
       "symbol": "ENDURANCE.NS",
       "close": 2665.1,
-      "rsi14": 60.8,
+      "rsi14": 61.0,
       "date": "2026-12-11"
     },
     {
@@ -17216,7 +17210,7 @@
     {
       "symbol": "EPIGRAL.NS",
       "close": 986.15,
-      "rsi14": 57.9,
+      "rsi14": 57.5,
       "date": "2026-12-11"
     },
     {
@@ -17576,7 +17570,7 @@
     {
       "symbol": "GENESYS.NS",
       "close": 164.93,
-      "rsi14": 37.3,
+      "rsi14": 37.0,
       "date": "2026-12-11"
     },
     {
@@ -17708,7 +17702,7 @@
     {
       "symbol": "GOCLCORP.NS",
       "close": 310.6,
-      "rsi14": 33.2,
+      "rsi14": 33.5,
       "date": "2026-12-11"
     },
     {
@@ -17834,7 +17828,7 @@
     {
       "symbol": "GRAPHITE.NS",
       "close": 819.0,
-      "rsi14": 58.3,
+      "rsi14": 58.0,
       "date": "2026-12-11"
     },
     {
@@ -17870,7 +17864,7 @@
     {
       "symbol": "GREENPANEL.NS",
       "close": 157.88,
-      "rsi14": 60.2,
+      "rsi14": 60.0,
       "date": "2026-12-11"
     },
     {
@@ -18104,7 +18098,7 @@
     {
       "symbol": "HEMIPROP.NS",
       "close": 108.15,
-      "rsi14": 46.2,
+      "rsi14": 46.3,
       "date": "2026-12-11"
     },
     {
@@ -18554,7 +18548,7 @@
     {
       "symbol": "INDIQUBE.NS",
       "close": 179.25,
-      "rsi14": 47.1,
+      "rsi14": 47.2,
       "date": "2026-12-10"
     },
     {
@@ -18740,7 +18734,7 @@
     {
       "symbol": "IRCON.NS",
       "close": 108.02,
-      "rsi14": 50.6,
+      "rsi14": 50.7,
       "date": "2026-12-11"
     },
     {
@@ -18932,7 +18926,7 @@
     {
       "symbol": "JINDWORLD.NS",
       "close": 34.82,
-      "rsi14": 35.4,
+      "rsi14": 35.3,
       "date": "2026-12-11"
     },
     {
@@ -19358,7 +19352,7 @@
     {
       "symbol": "KPIGREEN.NS",
       "close": 303.1,
-      "rsi14": 44.5,
+      "rsi14": 44.6,
       "date": "2026-12-11"
     },
     {
@@ -19430,7 +19424,7 @@
     {
       "symbol": "KSB.NS",
       "close": 649.0,
-      "rsi14": 44.7,
+      "rsi14": 44.1,
       "date": "2026-12-11"
     },
     {
@@ -19688,7 +19682,7 @@
     {
       "symbol": "M&M.NS",
       "close": 3406.0,
-      "rsi14": 56.7,
+      "rsi14": 57.0,
       "date": "2026-12-11"
     },
     {
@@ -19826,7 +19820,7 @@
     {
       "symbol": "MARICO.NS",
       "close": 938.5,
-      "rsi14": 60.2,
+      "rsi14": 60.5,
       "date": "2026-12-10"
     },
     {
@@ -20083,9 +20077,9 @@
     },
     {
       "symbol": "MONARCH.NS",
-      "close": 314.35,
-      "rsi14": 30.2,
-      "date": "2026-12-10"
+      "close": 311.9,
+      "rsi14": 28.8,
+      "date": "2026-12-11"
     },
     {
       "symbol": "MONTECARLO.NS",
@@ -20312,7 +20306,7 @@
     {
       "symbol": "NDTV.NS",
       "close": 62.11,
-      "rsi14": 43.1,
+      "rsi14": 43.2,
       "date": "2026-12-10"
     },
     {
@@ -20414,7 +20408,7 @@
     {
       "symbol": "NIITLTD.NS",
       "close": 76.11,
-      "rsi14": 58.5,
+      "rsi14": 58.3,
       "date": "2026-12-10"
     },
     {
@@ -20540,7 +20534,7 @@
     {
       "symbol": "NURECA.NS",
       "close": 300.7,
-      "rsi14": 44.3,
+      "rsi14": 44.1,
       "date": "2026-12-10"
     },
     {
@@ -20774,7 +20768,7 @@
     {
       "symbol": "PARKHOSPS.NS",
       "close": 232.8,
-      "rsi14": 43.4,
+      "rsi14": 43.7,
       "date": "2026-12-10"
     },
     {
@@ -21062,7 +21056,7 @@
     {
       "symbol": "POWERINDIA.NS",
       "close": 31550.0,
-      "rsi14": 54.3,
+      "rsi14": 54.1,
       "date": "2026-12-11"
     },
     {
@@ -21266,7 +21260,7 @@
     {
       "symbol": "RADICO.NS",
       "close": 4680.0,
-      "rsi14": 55.4,
+      "rsi14": 55.5,
       "date": "2026-12-10"
     },
     {
@@ -21308,7 +21302,7 @@
     {
       "symbol": "RAJRILTD.NS",
       "close": 20.48,
-      "rsi14": 43.0,
+      "rsi14": 43.3,
       "date": "2026-12-10"
     },
     {
@@ -21506,13 +21500,13 @@
     {
       "symbol": "RICOAUTO.NS",
       "close": 89.78,
-      "rsi14": 34.5,
+      "rsi14": 34.3,
       "date": "2026-12-10"
     },
     {
       "symbol": "RIIL.NS",
       "close": 686.8,
-      "rsi14": 45.2,
+      "rsi14": 45.4,
       "date": "2026-12-10"
     },
     {
@@ -21794,7 +21788,7 @@
     {
       "symbol": "SANGAMIND.NS",
       "close": 730.0,
-      "rsi14": 68.2,
+      "rsi14": 68.0,
       "date": "2026-12-10"
     },
     {
@@ -21998,7 +21992,7 @@
     {
       "symbol": "SGIL.NS",
       "close": 549.45,
-      "rsi14": 51.7,
+      "rsi14": 51.5,
       "date": "2026-12-10"
     },
     {
@@ -22280,7 +22274,7 @@
     {
       "symbol": "SMLMAH.NS",
       "close": 4465.2,
-      "rsi14": 37.7,
+      "rsi14": 39.4,
       "date": "2026-12-10"
     },
     {
@@ -22340,7 +22334,7 @@
     {
       "symbol": "SONATSOFTW.NS",
       "close": 230.7,
-      "rsi14": 47.0,
+      "rsi14": 47.3,
       "date": "2026-12-10"
     },
     {
@@ -22460,7 +22454,7 @@
     {
       "symbol": "STEELXIND.NS",
       "close": 10.49,
-      "rsi14": 53.1,
+      "rsi14": 53.3,
       "date": "2026-12-10"
     },
     {
@@ -22562,7 +22556,7 @@
     {
       "symbol": "SUNCLAY.NS",
       "close": 981.3,
-      "rsi14": 30.5,
+      "rsi14": 30.8,
       "date": "2026-12-10"
     },
     {
@@ -22688,7 +22682,7 @@
     {
       "symbol": "SWIGGY.NS",
       "close": 192.8,
-      "rsi14": 53.5,
+      "rsi14": 53.2,
       "date": "2026-12-10"
     },
     {
@@ -22892,7 +22886,7 @@
     {
       "symbol": "TECHM.NS",
       "close": 947.8,
-      "rsi14": 22.8,
+      "rsi14": 59.9,
       "date": "2026-12-10"
     },
     {
@@ -22988,7 +22982,7 @@
     {
       "symbol": "TI.NS",
       "close": 566.5,
-      "rsi14": 58.6,
+      "rsi14": 58.5,
       "date": "2026-12-10"
     },
     {
@@ -23048,7 +23042,7 @@
     {
       "symbol": "TIRUMALCHM.NS",
       "close": 119.25,
-      "rsi14": 46.8,
+      "rsi14": 46.6,
       "date": "2026-12-10"
     },
     {
@@ -23078,7 +23072,7 @@
     {
       "symbol": "TMPV.NS",
       "close": 258.0,
-      "rsi14": 41.3,
+      "rsi14": 41.6,
       "date": "2026-12-10"
     },
     {
@@ -23168,7 +23162,7 @@
     {
       "symbol": "TVSHLTD.NS",
       "close": 12215.0,
-      "rsi14": 40.0,
+      "rsi14": 40.3,
       "date": "2026-12-10"
     },
     {
@@ -23234,7 +23228,7 @@
     {
       "symbol": "UJJIVANSFB.NS",
       "close": 52.22,
-      "rsi14": 29.7,
+      "rsi14": 30.1,
       "date": "2026-12-10"
     },
     {
@@ -23312,7 +23306,7 @@
     {
       "symbol": "URBANCO.NS",
       "close": 187.01,
-      "rsi14": 59.7,
+      "rsi14": 59.8,
       "date": "2026-12-10"
     },
     {
@@ -23588,7 +23582,7 @@
     {
       "symbol": "VSTTILLERS.NS",
       "close": 3298.0,
-      "rsi14": 27.7,
+      "rsi14": 27.9,
       "date": "2026-12-10"
     },
     {
@@ -23660,7 +23654,7 @@
     {
       "symbol": "WELCORP.NS",
       "close": 2300.9,
-      "rsi14": 47.8,
+      "rsi14": 47.6,
       "date": "2026-12-10"
     },
     {
@@ -23744,7 +23738,7 @@
     {
       "symbol": "WSTCSTPAPR.NS",
       "close": 671.95,
-      "rsi14": 48.7,
+      "rsi14": 48.6,
       "date": "2026-12-10"
     },
     {
@@ -23786,7 +23780,7 @@
     {
       "symbol": "ZAGGLE.NS",
       "close": 163.12,
-      "rsi14": 50.0,
+      "rsi14": 50.1,
       "date": "2026-12-10"
     },
     {
