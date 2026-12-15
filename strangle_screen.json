@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:03:57.405102+00:00",
+  "generated_at": "2026-12-15T11:40:20.328040+00:00",
   "threshold_pct": 10.0,
   "universe": "nse_fno",
   "universe_size": 213,
@@ -1870,7 +1870,7 @@
     {
       "symbol": "NMDC.NS",
       "month": "2019-01",
-      "return_pct": -0.0,
+      "return_pct": 0.0,
       "status": "Win",
       "rsi_at_start": 47.9
     },
@@ -25082,7 +25082,7 @@
     {
       "symbol": "ADANIENT.NS",
       "month": "2018-09",
-      "return_pct": -9.93,
+      "return_pct": -9.94,
       "status": "Win",
       "rsi_at_start": 58.0
     },
@@ -25243,7 +25243,7 @@
     {
       "symbol": "ADANIENT.NS",
       "month": "2020-08",
-      "return_pct": 59.51,
+      "return_pct": 59.52,
       "status": "Loose",
       "rsi_at_start": 59.8
     },
@@ -121297,7 +121297,7 @@
     {
       "symbol": "NAM-INDIA.NS",
       "month": "2020-01",
-      "return_pct": 2.24,
+      "return_pct": 2.23,
       "status": "Win",
       "rsi_at_start": 54.6
     },
