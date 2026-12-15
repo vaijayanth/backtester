@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:17:21.934592+00:00",
+  "generated_at": "2026-12-15T07:57:21.557350+00:00",
   "threshold_pct": 10.0,
   "universe": "nse_fno",
   "universe_size": 213,
@@ -1694,15 +1694,8 @@
     },
     {
       "symbol": "NMDC.NS",
-      "month": "2016-11",
-      "return_pct": 1.33,
-      "status": "Win",
-      "rsi_at_start": null
-    },
-    {
-      "symbol": "NMDC.NS",
       "month": "2016-12",
-      "return_pct": 0.61,
+      "return_pct": -2.06,
       "status": "Win",
       "rsi_at_start": null
     },
@@ -1711,28 +1704,28 @@
       "month": "2017-01",
       "return_pct": 16.1,
       "status": "Loose",
-      "rsi_at_start": 59.1
+      "rsi_at_start": null
     },
     {
       "symbol": "NMDC.NS",
       "month": "2017-02",
       "return_pct": 4.59,
       "status": "Win",
-      "rsi_at_start": 67.1
+      "rsi_at_start": 65.0
     },
     {
       "symbol": "NMDC.NS",
       "month": "2017-03",
       "return_pct": -8.34,
       "status": "Win",
-      "rsi_at_start": 63.8
+      "rsi_at_start": 63.2
     },
     {
       "symbol": "NMDC.NS",
       "month": "2017-04",
       "return_pct": -4.28,
       "status": "Win",
-      "rsi_at_start": 45.3
+      "rsi_at_start": 45.1
     },
     {
       "symbol": "NMDC.NS",
@@ -1877,7 +1870,7 @@
     {
       "symbol": "NMDC.NS",
       "month": "2019-01",
-      "return_pct": -0.0,
+      "return_pct": 0.0,
       "status": "Win",
       "rsi_at_start": 47.9
     },
@@ -24941,16 +24934,9 @@
     },
     {
       "symbol": "ADANIENT.NS",
-      "month": "2016-11",
-      "return_pct": 9.14,
-      "status": "Win",
-      "rsi_at_start": null
-    },
-    {
-      "symbol": "ADANIENT.NS",
       "month": "2016-12",
-      "return_pct": 12.08,
-      "status": "Loose",
+      "return_pct": 8.74,
+      "status": "Win",
       "rsi_at_start": null
     },
     {
@@ -24958,28 +24944,28 @@
       "month": "2017-01",
       "return_pct": 12.02,
       "status": "Loose",
-      "rsi_at_start": 75.8
+      "rsi_at_start": null
     },
     {
       "symbol": "ADANIENT.NS",
       "month": "2017-02",
       "return_pct": 11.93,
       "status": "Loose",
-      "rsi_at_start": 69.3
+      "rsi_at_start": 67.9
     },
     {
       "symbol": "ADANIENT.NS",
       "month": "2017-03",
       "return_pct": 9.65,
       "status": "Win",
-      "rsi_at_start": 64.3
+      "rsi_at_start": 63.9
     },
     {
       "symbol": "ADANIENT.NS",
       "month": "2017-04",
       "return_pct": 0.09,
       "status": "Win",
-      "rsi_at_start": 73.6
+      "rsi_at_start": 73.5
     },
     {
       "symbol": "ADANIENT.NS",
@@ -25096,7 +25082,7 @@
     {
       "symbol": "ADANIENT.NS",
       "month": "2018-09",
-      "return_pct": -9.93,
+      "return_pct": -9.94,
       "status": "Win",
       "rsi_at_start": 58.0
     },
@@ -62559,15 +62545,8 @@
     },
     {
       "symbol": "BANKINDIA.NS",
-      "month": "2016-11",
-      "return_pct": -1.65,
-      "status": "Win",
-      "rsi_at_start": null
-    },
-    {
-      "symbol": "BANKINDIA.NS",
       "month": "2016-12",
-      "return_pct": -9.87,
+      "return_pct": -4.67,
       "status": "Win",
       "rsi_at_start": null
     },
@@ -62576,21 +62555,21 @@
       "month": "2017-01",
       "return_pct": 9.19,
       "status": "Win",
-      "rsi_at_start": 35.0
+      "rsi_at_start": null
     },
     {
       "symbol": "BANKINDIA.NS",
       "month": "2017-02",
       "return_pct": 9.25,
       "status": "Win",
-      "rsi_at_start": 65.7
+      "rsi_at_start": 65.1
     },
     {
       "symbol": "BANKINDIA.NS",
       "month": "2017-03",
       "return_pct": 8.28,
       "status": "Win",
-      "rsi_at_start": 57.5
+      "rsi_at_start": 57.4
     },
     {
       "symbol": "BANKINDIA.NS",
@@ -104188,15 +104167,8 @@
     },
     {
       "symbol": "JSWENERGY.NS",
-      "month": "2016-11",
-      "return_pct": 7.97,
-      "status": "Win",
-      "rsi_at_start": null
-    },
-    {
-      "symbol": "JSWENERGY.NS",
       "month": "2016-12",
-      "return_pct": 1.42,
+      "return_pct": 2.35,
       "status": "Win",
       "rsi_at_start": null
     },
@@ -104205,28 +104177,28 @@
       "month": "2017-01",
       "return_pct": 0.08,
       "status": "Win",
-      "rsi_at_start": 62.7
+      "rsi_at_start": null
     },
     {
       "symbol": "JSWENERGY.NS",
       "month": "2017-02",
       "return_pct": 7.24,
       "status": "Win",
-      "rsi_at_start": 48.9
+      "rsi_at_start": 46.5
     },
     {
       "symbol": "JSWENERGY.NS",
       "month": "2017-03",
       "return_pct": -4.27,
       "status": "Win",
-      "rsi_at_start": 58.7
+      "rsi_at_start": 57.9
     },
     {
       "symbol": "JSWENERGY.NS",
       "month": "2017-04",
       "return_pct": 6.43,
       "status": "Win",
-      "rsi_at_start": 57.8
+      "rsi_at_start": 57.7
     },
     {
       "symbol": "JSWENERGY.NS",
@@ -111076,15 +111048,8 @@
     },
     {
       "symbol": "LTF.NS",
-      "month": "2016-11",
-      "return_pct": 6.62,
-      "status": "Win",
-      "rsi_at_start": null
-    },
-    {
-      "symbol": "LTF.NS",
       "month": "2016-12",
-      "return_pct": -2.5,
+      "return_pct": 4.29,
       "status": "Win",
       "rsi_at_start": null
     },
@@ -111093,14 +111058,14 @@
       "month": "2017-01",
       "return_pct": 10.54,
       "status": "Loose",
-      "rsi_at_start": 55.8
+      "rsi_at_start": null
     },
     {
       "symbol": "LTF.NS",
       "month": "2017-02",
       "return_pct": 18.22,
       "status": "Loose",
-      "rsi_at_start": 67.9
+      "rsi_at_start": 68.1
     },
     {
       "symbol": "LTF.NS",
@@ -111364,7 +111329,7 @@
     {
       "symbol": "LTF.NS",
       "month": "2020-04",
-      "return_pct": 28.12,
+      "return_pct": 28.13,
       "status": "Loose",
       "rsi_at_start": 23.1
     },
@@ -162429,13 +162394,6 @@
       "win_pct": 72.5
     },
     {
-      "symbol": "JSWENERGY.NS",
-      "win": 87,
-      "loose": 34,
-      "total": 121,
-      "win_pct": 71.9
-    },
-    {
       "symbol": "JUBLFOOD.NS",
       "win": 87,
       "loose": 34,
@@ -162448,6 +162406,13 @@
       "loose": 34,
       "total": 121,
       "win_pct": 71.9
+    },
+    {
+      "symbol": "JSWENERGY.NS",
+      "win": 86,
+      "loose": 34,
+      "total": 120,
+      "win_pct": 71.7
     },
     {
       "symbol": "360ONE.NS",
@@ -162535,10 +162500,10 @@
     },
     {
       "symbol": "NMDC.NS",
-      "win": 84,
+      "win": 83,
       "loose": 37,
-      "total": 121,
-      "win_pct": 69.4
+      "total": 120,
+      "win_pct": 69.2
     },
     {
       "symbol": "ASHOKLEY.NS",
@@ -162765,13 +162730,6 @@
       "win_pct": 62.8
     },
     {
-      "symbol": "LTF.NS",
-      "win": 76,
-      "loose": 45,
-      "total": 121,
-      "win_pct": 62.8
-    },
-    {
       "symbol": "NATIONALUM.NS",
       "win": 76,
       "loose": 45,
@@ -162801,6 +162759,13 @@
     },
     {
       "symbol": "KEI.NS",
+      "win": 75,
+      "loose": 45,
+      "total": 120,
+      "win_pct": 62.5
+    },
+    {
+      "symbol": "LTF.NS",
       "win": 75,
       "loose": 45,
       "total": 120,
@@ -162968,6 +162933,13 @@
       "win_pct": 57.5
     },
     {
+      "symbol": "ADANIENT.NS",
+      "win": 68,
+      "loose": 52,
+      "total": 120,
+      "win_pct": 56.7
+    },
+    {
       "symbol": "COFORGE.NS",
       "win": 68,
       "loose": 52,
@@ -162982,18 +162954,11 @@
       "win_pct": 56.7
     },
     {
-      "symbol": "ADANIENT.NS",
-      "win": 68,
-      "loose": 53,
-      "total": 121,
-      "win_pct": 56.2
-    },
-    {
       "symbol": "BANKINDIA.NS",
-      "win": 68,
+      "win": 67,
       "loose": 53,
-      "total": 121,
-      "win_pct": 56.2
+      "total": 120,
+      "win_pct": 55.8
     },
     {
       "symbol": "PATANJALI.NS",
@@ -163111,15 +163076,15 @@
   "monthly_aggregate": [
     {
       "month": "2016-11",
-      "win_count": 63,
+      "win_count": 58,
       "loose_count": 9,
-      "final_impression": 54
+      "final_impression": 49
     },
     {
       "month": "2016-12",
-      "win_count": 136,
-      "loose_count": 21,
-      "final_impression": 115
+      "win_count": 137,
+      "loose_count": 20,
+      "final_impression": 117
     },
     {
       "month": "2017-01",
