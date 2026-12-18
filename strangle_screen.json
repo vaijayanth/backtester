@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:20:59.739891+00:00",
+  "generated_at": "2026-12-18T08:46:16.905812+00:00",
   "threshold_pct": 10.0,
   "universe": "nse_fno",
   "universe_size": 213,
@@ -11676,38 +11676,31 @@
     },
     {
       "symbol": "APOLLOHOSP.NS",
-      "month": "2016-11",
-      "return_pct": -8.05,
+      "month": "2016-12",
+      "return_pct": -2.73,
       "status": "Win",
       "rsi_at_start": null
-    },
-    {
-      "symbol": "APOLLOHOSP.NS",
-      "month": "2016-12",
-      "return_pct": -1.1,
-      "status": "Win",
-      "rsi_at_start": 41.5
     },
     {
       "symbol": "APOLLOHOSP.NS",
       "month": "2017-01",
       "return_pct": 4.24,
       "status": "Win",
-      "rsi_at_start": 47.9
+      "rsi_at_start": null
     },
     {
       "symbol": "APOLLOHOSP.NS",
       "month": "2017-02",
       "return_pct": 5.7,
       "status": "Win",
-      "rsi_at_start": 60.0
+      "rsi_at_start": 60.5
     },
     {
       "symbol": "APOLLOHOSP.NS",
       "month": "2017-03",
       "return_pct": -11.71,
       "status": "Loose",
-      "rsi_at_start": 65.9
+      "rsi_at_start": 66.1
     },
     {
       "symbol": "APOLLOHOSP.NS",
@@ -11747,7 +11740,7 @@
     {
       "symbol": "APOLLOHOSP.NS",
       "month": "2017-09",
-      "return_pct": -7.71,
+      "return_pct": -7.72,
       "status": "Win",
       "rsi_at_start": 34.7
     },
@@ -11775,7 +11768,7 @@
     {
       "symbol": "APOLLOHOSP.NS",
       "month": "2018-01",
-      "return_pct": -4.37,
+      "return_pct": -4.38,
       "status": "Win",
       "rsi_at_start": 60.3
     },
@@ -12211,7 +12204,7 @@
       "month": "2023-03",
       "return_pct": -2.06,
       "status": "Win",
-      "rsi_at_start": 49.3
+      "rsi_at_start": 49.4
     },
     {
       "symbol": "APOLLOHOSP.NS",
@@ -15575,45 +15568,38 @@
     },
     {
       "symbol": "MARUTI.NS",
-      "month": "2016-11",
-      "return_pct": -8.62,
+      "month": "2016-12",
+      "return_pct": 2.79,
       "status": "Win",
       "rsi_at_start": null
-    },
-    {
-      "symbol": "MARUTI.NS",
-      "month": "2016-12",
-      "return_pct": 1.02,
-      "status": "Win",
-      "rsi_at_start": 39.5
     },
     {
       "symbol": "MARUTI.NS",
       "month": "2017-01",
       "return_pct": 10.79,
       "status": "Loose",
-      "rsi_at_start": 60.2
+      "rsi_at_start": null
     },
     {
       "symbol": "MARUTI.NS",
       "month": "2017-02",
       "return_pct": 0.38,
       "status": "Win",
-      "rsi_at_start": 79.9
+      "rsi_at_start": 85.2
     },
     {
       "symbol": "MARUTI.NS",
       "month": "2017-03",
       "return_pct": 0.93,
       "status": "Win",
-      "rsi_at_start": 48.5
+      "rsi_at_start": 49.5
     },
     {
       "symbol": "MARUTI.NS",
       "month": "2017-04",
       "return_pct": 7.05,
       "status": "Win",
-      "rsi_at_start": 56.0
+      "rsi_at_start": 56.3
     },
     {
       "symbol": "MARUTI.NS",
@@ -19789,45 +19775,38 @@
     },
     {
       "symbol": "HINDUNILVR.NS",
-      "month": "2016-11",
-      "return_pct": -0.71,
+      "month": "2016-12",
+      "return_pct": 1.14,
       "status": "Win",
       "rsi_at_start": null
-    },
-    {
-      "symbol": "HINDUNILVR.NS",
-      "month": "2016-12",
-      "return_pct": -2.09,
-      "status": "Win",
-      "rsi_at_start": 54.3
     },
     {
       "symbol": "HINDUNILVR.NS",
       "month": "2017-01",
       "return_pct": 3.31,
       "status": "Win",
-      "rsi_at_start": 53.0
+      "rsi_at_start": null
     },
     {
       "symbol": "HINDUNILVR.NS",
       "month": "2017-02",
       "return_pct": 1.04,
       "status": "Win",
-      "rsi_at_start": 56.7
+      "rsi_at_start": 58.9
     },
     {
       "symbol": "HINDUNILVR.NS",
       "month": "2017-03",
       "return_pct": 4.99,
       "status": "Win",
-      "rsi_at_start": 63.1
+      "rsi_at_start": 63.7
     },
     {
       "symbol": "HINDUNILVR.NS",
       "month": "2017-04",
       "return_pct": 2.29,
       "status": "Win",
-      "rsi_at_start": 67.6
+      "rsi_at_start": 67.7
     },
     {
       "symbol": "HINDUNILVR.NS",
@@ -20630,7 +20609,7 @@
     {
       "symbol": "HINDUNILVR.NS",
       "month": "2026-11",
-      "return_pct": 15.05,
+      "return_pct": 16.14,
       "status": "Loose",
       "rsi_at_start": 54.7
     },
@@ -35763,38 +35742,31 @@
     },
     {
       "symbol": "ICICIBANK.NS",
-      "month": "2016-11",
-      "return_pct": -3.72,
+      "month": "2016-12",
+      "return_pct": -0.04,
       "status": "Win",
       "rsi_at_start": null
-    },
-    {
-      "symbol": "ICICIBANK.NS",
-      "month": "2016-12",
-      "return_pct": -4.11,
-      "status": "Win",
-      "rsi_at_start": 38.7
     },
     {
       "symbol": "ICICIBANK.NS",
       "month": "2017-01",
       "return_pct": 4.94,
       "status": "Win",
-      "rsi_at_start": 41.5
+      "rsi_at_start": null
     },
     {
       "symbol": "ICICIBANK.NS",
       "month": "2017-02",
       "return_pct": 3.95,
       "status": "Win",
-      "rsi_at_start": 66.9
+      "rsi_at_start": 67.5
     },
     {
       "symbol": "ICICIBANK.NS",
       "month": "2017-03",
       "return_pct": -0.27,
       "status": "Win",
-      "rsi_at_start": 51.4
+      "rsi_at_start": 51.5
     },
     {
       "symbol": "ICICIBANK.NS",
@@ -42714,38 +42686,31 @@
     },
     {
       "symbol": "TCS.NS",
-      "month": "2016-11",
-      "return_pct": -2.65,
+      "month": "2016-12",
+      "return_pct": 3.75,
       "status": "Win",
       "rsi_at_start": null
-    },
-    {
-      "symbol": "TCS.NS",
-      "month": "2016-12",
-      "return_pct": 3.89,
-      "status": "Win",
-      "rsi_at_start": 48.7
     },
     {
       "symbol": "TCS.NS",
       "month": "2017-01",
       "return_pct": -5.51,
       "status": "Win",
-      "rsi_at_start": 62.4
+      "rsi_at_start": null
     },
     {
       "symbol": "TCS.NS",
       "month": "2017-02",
       "return_pct": 11.09,
       "status": "Loose",
-      "rsi_at_start": 34.4
+      "rsi_at_start": 34.6
     },
     {
       "symbol": "TCS.NS",
       "month": "2017-03",
       "return_pct": -1.94,
       "status": "Win",
-      "rsi_at_start": 60.9
+      "rsi_at_start": 61.0
     },
     {
       "symbol": "TCS.NS",
@@ -54831,52 +54796,45 @@
     },
     {
       "symbol": "AMBUJACEM.NS",
-      "month": "2016-11",
-      "return_pct": -13.05,
-      "status": "Loose",
-      "rsi_at_start": null
-    },
-    {
-      "symbol": "AMBUJACEM.NS",
       "month": "2016-12",
-      "return_pct": -2.64,
+      "return_pct": 2.59,
       "status": "Win",
-      "rsi_at_start": 30.0
+      "rsi_at_start": null
     },
     {
       "symbol": "AMBUJACEM.NS",
       "month": "2017-01",
       "return_pct": 9.59,
       "status": "Win",
-      "rsi_at_start": 54.7
+      "rsi_at_start": null
     },
     {
       "symbol": "AMBUJACEM.NS",
       "month": "2017-02",
-      "return_pct": -0.0,
+      "return_pct": 0.0,
       "status": "Win",
-      "rsi_at_start": 69.1
+      "rsi_at_start": 73.0
     },
     {
       "symbol": "AMBUJACEM.NS",
       "month": "2017-03",
       "return_pct": 3.97,
       "status": "Win",
-      "rsi_at_start": 46.7
+      "rsi_at_start": 47.8
     },
     {
       "symbol": "AMBUJACEM.NS",
       "month": "2017-04",
       "return_pct": 2.82,
       "status": "Win",
-      "rsi_at_start": 61.6
+      "rsi_at_start": 61.9
     },
     {
       "symbol": "AMBUJACEM.NS",
       "month": "2017-05",
       "return_pct": -1.37,
       "status": "Win",
-      "rsi_at_start": 51.1
+      "rsi_at_start": 51.2
     },
     {
       "symbol": "AMBUJACEM.NS",
@@ -64057,52 +64015,45 @@
     },
     {
       "symbol": "BHARATFORG.NS",
-      "month": "2016-11",
-      "return_pct": 7.82,
+      "month": "2016-12",
+      "return_pct": -6.93,
       "status": "Win",
       "rsi_at_start": null
-    },
-    {
-      "symbol": "BHARATFORG.NS",
-      "month": "2016-12",
-      "return_pct": -0.16,
-      "status": "Win",
-      "rsi_at_start": 58.0
     },
     {
       "symbol": "BHARATFORG.NS",
       "month": "2017-01",
       "return_pct": 2.64,
       "status": "Win",
-      "rsi_at_start": 52.5
+      "rsi_at_start": null
     },
     {
       "symbol": "BHARATFORG.NS",
       "month": "2017-02",
       "return_pct": 13.29,
       "status": "Loose",
-      "rsi_at_start": 61.2
+      "rsi_at_start": 57.1
     },
     {
       "symbol": "BHARATFORG.NS",
       "month": "2017-03",
       "return_pct": -1.06,
       "status": "Win",
-      "rsi_at_start": 59.3
+      "rsi_at_start": 58.4
     },
     {
       "symbol": "BHARATFORG.NS",
       "month": "2017-04",
       "return_pct": 8.78,
       "status": "Win",
-      "rsi_at_start": 62.9
+      "rsi_at_start": 62.7
     },
     {
       "symbol": "BHARATFORG.NS",
       "month": "2017-05",
       "return_pct": 1.81,
       "status": "Win",
-      "rsi_at_start": 67.5
+      "rsi_at_start": 67.4
     },
     {
       "symbol": "BHARATFORG.NS",
@@ -70462,45 +70413,38 @@
     },
     {
       "symbol": "CANBK.NS",
-      "month": "2016-11",
-      "return_pct": 7.21,
-      "status": "Win",
-      "rsi_at_start": null
-    },
-    {
-      "symbol": "CANBK.NS",
       "month": "2016-12",
-      "return_pct": -18.13,
+      "return_pct": -12.37,
       "status": "Loose",
-      "rsi_at_start": 58.2
+      "rsi_at_start": null
     },
     {
       "symbol": "CANBK.NS",
       "month": "2017-01",
       "return_pct": 6.75,
       "status": "Win",
-      "rsi_at_start": 29.4
+      "rsi_at_start": null
     },
     {
       "symbol": "CANBK.NS",
       "month": "2017-02",
       "return_pct": 6.62,
       "status": "Win",
-      "rsi_at_start": 59.9
+      "rsi_at_start": 56.2
     },
     {
       "symbol": "CANBK.NS",
       "month": "2017-03",
       "return_pct": 2.25,
       "status": "Win",
-      "rsi_at_start": 57.7
+      "rsi_at_start": 56.6
     },
     {
       "symbol": "CANBK.NS",
       "month": "2017-04",
       "return_pct": 18.0,
       "status": "Loose",
-      "rsi_at_start": 63.8
+      "rsi_at_start": 63.6
     },
     {
       "symbol": "CANBK.NS",
@@ -86555,38 +86499,31 @@
     },
     {
       "symbol": "GMRAIRPORT.NS",
-      "month": "2016-11",
-      "return_pct": -5.14,
+      "month": "2016-12",
+      "return_pct": 0.42,
       "status": "Win",
       "rsi_at_start": null
-    },
-    {
-      "symbol": "GMRAIRPORT.NS",
-      "month": "2016-12",
-      "return_pct": -1.66,
-      "status": "Win",
-      "rsi_at_start": 41.2
     },
     {
       "symbol": "GMRAIRPORT.NS",
       "month": "2017-01",
       "return_pct": 6.72,
       "status": "Win",
-      "rsi_at_start": 54.4
+      "rsi_at_start": null
     },
     {
       "symbol": "GMRAIRPORT.NS",
       "month": "2017-02",
       "return_pct": 24.22,
       "status": "Loose",
-      "rsi_at_start": 62.1
+      "rsi_at_start": 62.9
     },
     {
       "symbol": "GMRAIRPORT.NS",
       "month": "2017-03",
       "return_pct": 0.63,
       "status": "Win",
-      "rsi_at_start": 68.8
+      "rsi_at_start": 69.0
     },
     {
       "symbol": "GMRAIRPORT.NS",
@@ -126847,31 +126784,24 @@
     },
     {
       "symbol": "OIL.NS",
-      "month": "2016-11",
-      "return_pct": 4.06,
+      "month": "2016-12",
+      "return_pct": 2.73,
       "status": "Win",
       "rsi_at_start": null
-    },
-    {
-      "symbol": "OIL.NS",
-      "month": "2016-12",
-      "return_pct": 6.0,
-      "status": "Win",
-      "rsi_at_start": 61.1
     },
     {
       "symbol": "OIL.NS",
       "month": "2017-01",
       "return_pct": -2.91,
       "status": "Win",
-      "rsi_at_start": 68.6
+      "rsi_at_start": null
     },
     {
       "symbol": "OIL.NS",
       "month": "2017-02",
       "return_pct": 1.31,
       "status": "Win",
-      "rsi_at_start": 43.7
+      "rsi_at_start": 43.5
     },
     {
       "symbol": "OIL.NS",
@@ -127688,7 +127618,7 @@
     {
       "symbol": "OIL.NS",
       "month": "2026-11",
-      "return_pct": -0.2,
+      "return_pct": 1.42,
       "status": "Win",
       "rsi_at_start": 54.4
     },
@@ -161470,14 +161400,14 @@
       "win_pct": 90.8
     },
     {
-      "symbol": "HINDUNILVR.NS",
-      "win": 109,
+      "symbol": "CIPLA.NS",
+      "win": 108,
       "loose": 12,
-      "total": 121,
-      "win_pct": 90.1
+      "total": 120,
+      "win_pct": 90.0
     },
     {
-      "symbol": "CIPLA.NS",
+      "symbol": "HINDUNILVR.NS",
       "win": 108,
       "loose": 12,
       "total": 120,
@@ -161575,13 +161505,6 @@
       "win_pct": 86.0
     },
     {
-      "symbol": "TCS.NS",
-      "win": 104,
-      "loose": 17,
-      "total": 121,
-      "win_pct": 86.0
-    },
-    {
       "symbol": "MANKIND.NS",
       "win": 37,
       "loose": 6,
@@ -161590,6 +161513,13 @@
     },
     {
       "symbol": "DRREDDY.NS",
+      "win": 103,
+      "loose": 17,
+      "total": 120,
+      "win_pct": 85.8
+    },
+    {
+      "symbol": "TCS.NS",
       "win": 103,
       "loose": 17,
       "total": 120,
@@ -161701,13 +161631,6 @@
       "win_pct": 83.3
     },
     {
-      "symbol": "ICICIBANK.NS",
-      "win": 100,
-      "loose": 21,
-      "total": 121,
-      "win_pct": 82.6
-    },
-    {
       "symbol": "SUNPHARMA.NS",
       "win": 99,
       "loose": 21,
@@ -161722,7 +161645,21 @@
       "win_pct": 82.5
     },
     {
+      "symbol": "ICICIBANK.NS",
+      "win": 99,
+      "loose": 21,
+      "total": 120,
+      "win_pct": 82.5
+    },
+    {
       "symbol": "TATACONSUM.NS",
+      "win": 99,
+      "loose": 21,
+      "total": 120,
+      "win_pct": 82.5
+    },
+    {
+      "symbol": "AMBUJACEM.NS",
       "win": 99,
       "loose": 21,
       "total": 120,
@@ -161734,13 +161671,6 @@
       "loose": 21,
       "total": 120,
       "win_pct": 82.5
-    },
-    {
-      "symbol": "AMBUJACEM.NS",
-      "win": 99,
-      "loose": 22,
-      "total": 121,
-      "win_pct": 81.8
     },
     {
       "symbol": "INFY.NS",
@@ -161786,10 +161716,10 @@
     },
     {
       "symbol": "MARUTI.NS",
-      "win": 97,
+      "win": 96,
       "loose": 24,
-      "total": 121,
-      "win_pct": 80.2
+      "total": 120,
+      "win_pct": 80.0
     },
     {
       "symbol": "JIOFIN.NS",
@@ -161960,13 +161890,6 @@
       "win_pct": 76.9
     },
     {
-      "symbol": "BHARATFORG.NS",
-      "win": 93,
-      "loose": 28,
-      "total": 121,
-      "win_pct": 76.9
-    },
-    {
       "symbol": "WAAREEENER.NS",
       "win": 20,
       "loose": 6,
@@ -161975,6 +161898,13 @@
     },
     {
       "symbol": "BEL.NS",
+      "win": 92,
+      "loose": 28,
+      "total": 120,
+      "win_pct": 76.7
+    },
+    {
+      "symbol": "BHARATFORG.NS",
       "win": 92,
       "loose": 28,
       "total": 120,
@@ -162156,13 +162086,6 @@
       "win_pct": 74.2
     },
     {
-      "symbol": "APOLLOHOSP.NS",
-      "win": 89,
-      "loose": 32,
-      "total": 121,
-      "win_pct": 73.6
-    },
-    {
       "symbol": "INDUSINDBK.NS",
       "win": 89,
       "loose": 32,
@@ -162178,6 +162101,13 @@
     },
     {
       "symbol": "AUROPHARMA.NS",
+      "win": 88,
+      "loose": 32,
+      "total": 120,
+      "win_pct": 73.3
+    },
+    {
+      "symbol": "APOLLOHOSP.NS",
       "win": 88,
       "loose": 32,
       "total": 120,
@@ -162261,14 +162191,14 @@
       "win_pct": 71.9
     },
     {
-      "symbol": "OIL.NS",
-      "win": 87,
+      "symbol": "JSWENERGY.NS",
+      "win": 86,
       "loose": 34,
-      "total": 121,
-      "win_pct": 71.9
+      "total": 120,
+      "win_pct": 71.7
     },
     {
-      "symbol": "JSWENERGY.NS",
+      "symbol": "OIL.NS",
       "win": 86,
       "loose": 34,
       "total": 120,
@@ -162499,13 +162429,6 @@
       "win_pct": 65.8
     },
     {
-      "symbol": "CANBK.NS",
-      "win": 79,
-      "loose": 42,
-      "total": 121,
-      "win_pct": 65.3
-    },
-    {
       "symbol": "HINDPETRO.NS",
       "win": 79,
       "loose": 42,
@@ -162525,6 +162448,13 @@
       "loose": 32,
       "total": 92,
       "win_pct": 65.2
+    },
+    {
+      "symbol": "CANBK.NS",
+      "win": 78,
+      "loose": 42,
+      "total": 120,
+      "win_pct": 65.0
     },
     {
       "symbol": "IREDA.NS",
@@ -162583,13 +162513,6 @@
       "win_pct": 62.9
     },
     {
-      "symbol": "GMRAIRPORT.NS",
-      "win": 76,
-      "loose": 45,
-      "total": 121,
-      "win_pct": 62.8
-    },
-    {
       "symbol": "NATIONALUM.NS",
       "win": 76,
       "loose": 45,
@@ -162602,6 +162525,13 @@
       "loose": 44,
       "total": 118,
       "win_pct": 62.7
+    },
+    {
+      "symbol": "GMRAIRPORT.NS",
+      "win": 75,
+      "loose": 45,
+      "total": 120,
+      "win_pct": 62.5
     },
     {
       "symbol": "JINDALSTEL.NS",
@@ -162936,9 +162866,9 @@
   "monthly_aggregate": [
     {
       "month": "2016-11",
-      "win_count": 38,
-      "loose_count": 9,
-      "final_impression": 29
+      "win_count": 29,
+      "loose_count": 8,
+      "final_impression": 21
     },
     {
       "month": "2016-12",
