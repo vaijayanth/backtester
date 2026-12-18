@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T18:22:31.577847+00:00",
+  "generated_at": "2026-12-18T19:13:01.274618+00:00",
   "source_generated_at": {
-    "market_screens": "2026-12-18T18:22:20.052626+00:00",
-    "supertrend": "2026-12-18T18:22:31.452801+00:00"
+    "market_screens": "2026-12-18T19:12:53.121999+00:00",
+    "supertrend": "2026-12-18T19:13:01.167185+00:00"
   },
   "latest_market_date": "2026-12-18",
   "rule": "close >= trailing 252-session high AND Supertrend(10,3) green, excludes EQ_LONGTERM_EXCLUDE. qty_at_base_tier assumes the flat Rs1000 base tier only \u2014 NOT the real effective tier, which depends on live closed-trade count and the 100-positions/positive-combined-P&L doubling milestone. Does NOT exclude symbols you already hold \u2014 join against your own positions for that.",
