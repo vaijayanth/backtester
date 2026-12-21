@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T19:13:01.274618+00:00",
+  "generated_at": "2026-12-21T09:33:55.863870+00:00",
   "source_generated_at": {
-    "market_screens": "2026-12-18T19:12:53.121999+00:00",
-    "supertrend": "2026-12-18T19:13:01.167185+00:00"
+    "market_screens": "2026-12-21T09:33:47.710128+00:00",
+    "supertrend": "2026-12-21T09:33:55.756908+00:00"
   },
   "latest_market_date": "2026-12-18",
   "rule": "close >= trailing 252-session high AND Supertrend(10,3) green, excludes EQ_LONGTERM_EXCLUDE. qty_at_base_tier assumes the flat Rs1000 base tier only \u2014 NOT the real effective tier, which depends on live closed-trade count and the 100-positions/positive-combined-P&L doubling milestone. Does NOT exclude symbols you already hold \u2014 join against your own positions for that.",
   "base_position_rs": 1000,
   "universe_size": 1500,
-  "entry_count": 63,
+  "entry_count": 64,
   "entries": [
     {
       "symbol": "AARTIPHARM",
@@ -421,6 +421,17 @@
       "symbol": "MINDACORP",
       "close": 829.4,
       "high_52w": 829.4,
+      "pct_from_high": 0.0,
+      "date": "2026-12-18",
+      "supertrend_color": "green",
+      "flipped_today": false,
+      "recent_bullish_flip_days_ago": null,
+      "qty_at_base_tier": 1
+    },
+    {
+      "symbol": "MINDSPACE",
+      "close": 506.7,
+      "high_52w": 506.7,
       "pct_from_high": 0.0,
       "date": "2026-12-18",
       "supertrend_color": "green",
