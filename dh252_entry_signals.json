@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T22:16:12.252485+00:00",
+  "generated_at": "2026-12-22T09:30:52.299297+00:00",
   "source_generated_at": {
-    "market_screens": "2026-12-21T22:16:01.065992+00:00",
-    "supertrend": "2026-12-21T22:16:12.072404+00:00"
+    "market_screens": "2026-12-22T09:30:44.309031+00:00",
+    "supertrend": "2026-12-22T09:30:52.193878+00:00"
   },
   "latest_market_date": "2026-12-21",
   "rule": "close >= trailing 252-session high AND Supertrend(10,3) green, excludes EQ_LONGTERM_EXCLUDE. qty_at_base_tier assumes the flat Rs1000 base tier only \u2014 NOT the real effective tier, which depends on live closed-trade count and the 100-positions/positive-combined-P&L doubling milestone. Does NOT exclude symbols you already hold \u2014 join against your own positions for that.",
@@ -243,10 +243,10 @@
     },
     {
       "symbol": "MINDSPACE",
-      "close": 506.7,
-      "high_52w": 506.7,
+      "close": 508.25,
+      "high_52w": 508.25,
       "pct_from_high": 0.0,
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "supertrend_color": "green",
       "flipped_today": false,
       "recent_bullish_flip_days_ago": null,

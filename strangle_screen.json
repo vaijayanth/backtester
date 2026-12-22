@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:16:04.526757+00:00",
+  "generated_at": "2026-12-22T09:30:46.781021+00:00",
   "threshold_pct": 10.0,
   "universe": "nse_fno",
   "universe_size": 213,
@@ -855,7 +855,7 @@
     {
       "symbol": "TATASTEEL.NS",
       "month": "2016-12",
-      "return_pct": -3.6,
+      "return_pct": -3.28,
       "status": "Win",
       "rsi_at_start": null
     },
@@ -864,28 +864,28 @@
       "month": "2017-01",
       "return_pct": 17.69,
       "status": "Loose",
-      "rsi_at_start": 54.0
+      "rsi_at_start": null
     },
     {
       "symbol": "TATASTEEL.NS",
       "month": "2017-02",
       "return_pct": 4.02,
       "status": "Win",
-      "rsi_at_start": 68.9
+      "rsi_at_start": 71.7
     },
     {
       "symbol": "TATASTEEL.NS",
       "month": "2017-03",
       "return_pct": -0.47,
       "status": "Win",
-      "rsi_at_start": 67.5
+      "rsi_at_start": 68.1
     },
     {
       "symbol": "TATASTEEL.NS",
       "month": "2017-04",
       "return_pct": -7.56,
       "status": "Win",
-      "rsi_at_start": 52.1
+      "rsi_at_start": 52.2
     },
     {
       "symbol": "TATASTEEL.NS",
@@ -30766,7 +30766,7 @@
     {
       "symbol": "COALINDIA.NS",
       "month": "2016-12",
-      "return_pct": -2.64,
+      "return_pct": 3.09,
       "status": "Win",
       "rsi_at_start": null
     },
@@ -30775,35 +30775,35 @@
       "month": "2017-01",
       "return_pct": 3.05,
       "status": "Win",
-      "rsi_at_start": 49.4
+      "rsi_at_start": null
     },
     {
       "symbol": "COALINDIA.NS",
       "month": "2017-02",
       "return_pct": 3.84,
       "status": "Win",
-      "rsi_at_start": 55.1
+      "rsi_at_start": 60.2
     },
     {
       "symbol": "COALINDIA.NS",
       "month": "2017-03",
       "return_pct": -3.69,
       "status": "Win",
-      "rsi_at_start": 51.4
+      "rsi_at_start": 52.7
     },
     {
       "symbol": "COALINDIA.NS",
       "month": "2017-04",
       "return_pct": -5.47,
       "status": "Win",
-      "rsi_at_start": 49.5
+      "rsi_at_start": 49.8
     },
     {
       "symbol": "COALINDIA.NS",
       "month": "2017-05",
       "return_pct": -5.79,
       "status": "Win",
-      "rsi_at_start": 35.5
+      "rsi_at_start": 35.6
     },
     {
       "symbol": "COALINDIA.NS",
@@ -43527,7 +43527,7 @@
     {
       "symbol": "TATACONSUM.NS",
       "month": "2016-12",
-      "return_pct": 0.41,
+      "return_pct": -0.33,
       "status": "Win",
       "rsi_at_start": null
     },
@@ -43536,28 +43536,28 @@
       "month": "2017-01",
       "return_pct": 4.93,
       "status": "Win",
-      "rsi_at_start": 57.9
+      "rsi_at_start": null
     },
     {
       "symbol": "TATACONSUM.NS",
       "month": "2017-02",
       "return_pct": 6.97,
       "status": "Win",
-      "rsi_at_start": 60.7
+      "rsi_at_start": 63.3
     },
     {
       "symbol": "TATACONSUM.NS",
       "month": "2017-03",
       "return_pct": 8.7,
       "status": "Win",
-      "rsi_at_start": 64.3
+      "rsi_at_start": 64.8
     },
     {
       "symbol": "TATACONSUM.NS",
       "month": "2017-04",
       "return_pct": 1.63,
       "status": "Win",
-      "rsi_at_start": 64.9
+      "rsi_at_start": 65.0
     },
     {
       "symbol": "TATACONSUM.NS",
@@ -47727,7 +47727,7 @@
     {
       "symbol": "WIPRO.NS",
       "month": "2016-12",
-      "return_pct": 0.84,
+      "return_pct": 2.56,
       "status": "Win",
       "rsi_at_start": null
     },
@@ -47736,28 +47736,28 @@
       "month": "2017-01",
       "return_pct": -3.59,
       "status": "Win",
-      "rsi_at_start": 59.3
+      "rsi_at_start": null
     },
     {
       "symbol": "WIPRO.NS",
       "month": "2017-02",
       "return_pct": 6.5,
       "status": "Win",
-      "rsi_at_start": 34.3
+      "rsi_at_start": 36.8
     },
     {
       "symbol": "WIPRO.NS",
       "month": "2017-03",
       "return_pct": 5.68,
       "status": "Win",
-      "rsi_at_start": 66.0
+      "rsi_at_start": 66.3
     },
     {
       "symbol": "WIPRO.NS",
       "month": "2017-04",
       "return_pct": -4.3,
       "status": "Win",
-      "rsi_at_start": 57.0
+      "rsi_at_start": 57.1
     },
     {
       "symbol": "WIPRO.NS",
@@ -97378,7 +97378,7 @@
     {
       "symbol": "INDHOTEL.NS",
       "month": "2016-12",
-      "return_pct": -0.9,
+      "return_pct": 3.19,
       "status": "Win",
       "rsi_at_start": null
     },
@@ -97387,28 +97387,28 @@
       "month": "2017-01",
       "return_pct": 9.31,
       "status": "Win",
-      "rsi_at_start": 49.6
+      "rsi_at_start": null
     },
     {
       "symbol": "INDHOTEL.NS",
       "month": "2017-02",
       "return_pct": 16.05,
       "status": "Loose",
-      "rsi_at_start": 67.6
+      "rsi_at_start": 70.6
     },
     {
       "symbol": "INDHOTEL.NS",
       "month": "2017-03",
       "return_pct": -0.67,
       "status": "Win",
-      "rsi_at_start": 69.5
+      "rsi_at_start": 70.1
     },
     {
       "symbol": "INDHOTEL.NS",
       "month": "2017-04",
       "return_pct": 1.1,
       "status": "Win",
-      "rsi_at_start": 66.3
+      "rsi_at_start": 66.5
     },
     {
       "symbol": "INDHOTEL.NS",
@@ -97672,7 +97672,7 @@
     {
       "symbol": "INDHOTEL.NS",
       "month": "2020-06",
-      "return_pct": -0.0,
+      "return_pct": 0.0,
       "status": "Win",
       "rsi_at_start": 64.9
     },
@@ -108361,7 +108361,7 @@
     {
       "symbol": "LAURUSLABS.NS",
       "month": "2016-12",
-      "return_pct": -1.85,
+      "return_pct": 1.87,
       "status": "Win",
       "rsi_at_start": null
     },
@@ -108377,14 +108377,14 @@
       "month": "2017-02",
       "return_pct": 8.38,
       "status": "Win",
-      "rsi_at_start": 47.5
+      "rsi_at_start": 48.9
     },
     {
       "symbol": "LAURUSLABS.NS",
       "month": "2017-03",
       "return_pct": 0.65,
       "status": "Win",
-      "rsi_at_start": 51.3
+      "rsi_at_start": 51.5
     },
     {
       "symbol": "LAURUSLABS.NS",
@@ -134786,7 +134786,7 @@
     {
       "symbol": "PIIND.NS",
       "month": "2016-12",
-      "return_pct": -2.57,
+      "return_pct": 1.0,
       "status": "Win",
       "rsi_at_start": null
     },
@@ -134795,14 +134795,14 @@
       "month": "2017-01",
       "return_pct": 4.28,
       "status": "Win",
-      "rsi_at_start": 50.4
+      "rsi_at_start": null
     },
     {
       "symbol": "PIIND.NS",
       "month": "2017-02",
       "return_pct": -2.8,
       "status": "Win",
-      "rsi_at_start": 59.4
+      "rsi_at_start": 59.2
     },
     {
       "symbol": "PIIND.NS",
