@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:34:12.828209+00:00",
+  "generated_at": "2026-12-23T09:07:07.609017+00:00",
   "universe": "nse_fno",
   "universe_size": 213,
   "skipped": [],
@@ -215,12 +215,12 @@
     },
     {
       "symbol": "ICICIPRULI.NS",
-      "close": 454.85,
+      "close": 447.0,
       "high_52w": 522.35,
-      "pct_from_high": -12.92,
+      "pct_from_high": -14.43,
       "low_52w": 407.0,
-      "pct_from_low": 11.76,
-      "date": "2026-12-21"
+      "pct_from_low": 9.83,
+      "date": "2026-12-22"
     },
     {
       "symbol": "HDFCAMC.NS",
@@ -881,11 +881,11 @@
     },
     {
       "symbol": "BOSCHLTD.NS",
-      "close": 54735.0,
+      "close": 2736.75,
       "high_52w": 59100.0,
-      "pct_from_high": -7.39,
-      "low_52w": 28557.08,
-      "pct_from_low": 91.67,
+      "pct_from_high": -95.37,
+      "low_52w": 2736.75,
+      "pct_from_low": 0.0,
       "date": "2026-12-22"
     },
     {
@@ -2101,6 +2101,12 @@
   ],
   "rsi_oversold": [
     {
+      "symbol": "BOSCHLTD.NS",
+      "close": 2736.75,
+      "rsi14": 10.2,
+      "date": "2026-12-22"
+    },
+    {
       "symbol": "ADANIENT.NS",
       "close": 2268.3,
       "rsi14": 17.1,
@@ -2272,9 +2278,9 @@
     },
     {
       "symbol": "ICICIPRULI.NS",
-      "close": 454.85,
-      "rsi14": 46.1,
-      "date": "2026-12-21"
+      "close": 447.0,
+      "rsi14": 41.7,
+      "date": "2026-12-22"
     },
     {
       "symbol": "HDFCAMC.NS",
@@ -2716,8 +2722,8 @@
     },
     {
       "symbol": "BOSCHLTD.NS",
-      "close": 54735.0,
-      "rsi14": 52.3,
+      "close": 2736.75,
+      "rsi14": 10.2,
       "date": "2026-12-22"
     },
     {
