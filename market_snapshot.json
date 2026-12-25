@@ -1,31 +1,21 @@
 {
-  "generated_at": "2026-12-24T20:11:47.501087+00:00",
+  "generated_at": "2026-12-25T09:28:23.637168+00:00",
   "as_of_date": "2026-12-24",
   "newest_date_any_symbol": "2026-12-24",
-  "symbols_behind_as_of": 29,
+  "symbols_behind_as_of": 2,
   "universe_size": 1500,
   "pulse": {
     "counted": 1462,
-    "above_ema50": 441,
-    "above_ema50_pct": 30.16,
+    "above_ema50": 443,
+    "above_ema50_pct": 30.3,
     "above_ema200": 518,
     "above_ema200_pct": 35.43,
-    "above_both": 353,
-    "above_both_pct": 24.15,
-    "below_both": 856,
-    "below_both_pct": 58.55
+    "above_both": 354,
+    "above_both_pct": 24.21,
+    "below_both": 855,
+    "below_both_pct": 58.48
   },
   "breadth_trend": [
-    {
-      "date": "2016-11-07",
-      "above_ema50_pct": null,
-      "above_ema200_pct": null
-    },
-    {
-      "date": "2016-11-08",
-      "above_ema50_pct": null,
-      "above_ema200_pct": null
-    },
     {
       "date": "2016-11-09",
       "above_ema50_pct": null,
@@ -263,172 +253,172 @@
     },
     {
       "date": "2017-01-16",
-      "above_ema50_pct": 73.53,
+      "above_ema50_pct": null,
       "above_ema200_pct": null
     },
     {
       "date": "2017-01-17",
-      "above_ema50_pct": 61.76,
+      "above_ema50_pct": null,
       "above_ema200_pct": null
     },
     {
       "date": "2017-01-18",
-      "above_ema50_pct": 81.08,
+      "above_ema50_pct": 92.5,
       "above_ema200_pct": null
     },
     {
       "date": "2017-01-19",
-      "above_ema50_pct": 83.78,
+      "above_ema50_pct": 90.0,
       "above_ema200_pct": null
     },
     {
       "date": "2017-01-20",
-      "above_ema50_pct": 72.97,
+      "above_ema50_pct": 80.0,
       "above_ema200_pct": null
     },
     {
       "date": "2017-01-23",
-      "above_ema50_pct": 74.32,
+      "above_ema50_pct": 80.0,
       "above_ema200_pct": null
     },
     {
       "date": "2017-01-24",
-      "above_ema50_pct": 80.83,
+      "above_ema50_pct": 83.72,
       "above_ema200_pct": null
     },
     {
       "date": "2017-01-25",
-      "above_ema50_pct": 87.5,
+      "above_ema50_pct": 89.53,
       "above_ema200_pct": null
     },
     {
       "date": "2017-01-27",
-      "above_ema50_pct": 82.5,
+      "above_ema50_pct": 83.72,
       "above_ema200_pct": null
     },
     {
       "date": "2017-01-30",
-      "above_ema50_pct": 83.33,
+      "above_ema50_pct": 86.05,
       "above_ema200_pct": null
     },
     {
       "date": "2017-01-31",
-      "above_ema50_pct": 78.33,
+      "above_ema50_pct": 82.56,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-01",
-      "above_ema50_pct": 83.01,
+      "above_ema50_pct": 84.87,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-02",
-      "above_ema50_pct": 84.97,
+      "above_ema50_pct": 84.87,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-03",
-      "above_ema50_pct": 84.97,
+      "above_ema50_pct": 84.87,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-06",
-      "above_ema50_pct": 90.2,
+      "above_ema50_pct": 91.6,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-07",
-      "above_ema50_pct": 85.62,
+      "above_ema50_pct": 85.71,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-08",
-      "above_ema50_pct": 82.72,
+      "above_ema50_pct": 82.17,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-09",
-      "above_ema50_pct": 84.29,
+      "above_ema50_pct": 85.35,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-10",
-      "above_ema50_pct": 83.77,
+      "above_ema50_pct": 84.08,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-13",
-      "above_ema50_pct": 78.53,
+      "above_ema50_pct": 78.98,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-14",
-      "above_ema50_pct": 72.77,
+      "above_ema50_pct": 75.8,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-15",
-      "above_ema50_pct": 62.61,
+      "above_ema50_pct": 63.78,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-16",
-      "above_ema50_pct": 65.41,
+      "above_ema50_pct": 66.38,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-17",
-      "above_ema50_pct": 65.69,
+      "above_ema50_pct": 67.28,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-20",
-      "above_ema50_pct": 70.26,
+      "above_ema50_pct": 71.17,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-21",
-      "above_ema50_pct": 74.24,
+      "above_ema50_pct": 75.51,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-22",
-      "above_ema50_pct": 71.1,
+      "above_ema50_pct": 72.44,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-23",
-      "above_ema50_pct": 71.29,
+      "above_ema50_pct": 71.91,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-27",
-      "above_ema50_pct": 69.72,
+      "above_ema50_pct": 70.73,
       "above_ema200_pct": null
     },
     {
       "date": "2017-02-28",
-      "above_ema50_pct": 70.63,
+      "above_ema50_pct": 71.22,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-01",
-      "above_ema50_pct": 74.25,
+      "above_ema50_pct": 74.56,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-02",
-      "above_ema50_pct": 70.56,
+      "above_ema50_pct": 71.11,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-03",
-      "above_ema50_pct": 69.67,
+      "above_ema50_pct": 70.0,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-06",
-      "above_ema50_pct": 67.64,
+      "above_ema50_pct": 68.0,
       "above_ema200_pct": null
     },
     {
@@ -438,17 +428,17 @@
     },
     {
       "date": "2017-03-08",
-      "above_ema50_pct": 64.09,
+      "above_ema50_pct": 64.21,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-09",
-      "above_ema50_pct": 62.88,
+      "above_ema50_pct": 62.76,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-10",
-      "above_ema50_pct": 61.55,
+      "above_ema50_pct": 61.43,
       "above_ema200_pct": null
     },
     {
@@ -458,12 +448,12 @@
     },
     {
       "date": "2017-03-15",
-      "above_ema50_pct": 68.12,
+      "above_ema50_pct": 68.0,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-16",
-      "above_ema50_pct": 74.88,
+      "above_ema50_pct": 75.0,
       "above_ema200_pct": null
     },
     {
@@ -473,47 +463,47 @@
     },
     {
       "date": "2017-03-20",
-      "above_ema50_pct": 73.67,
+      "above_ema50_pct": 73.55,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-21",
-      "above_ema50_pct": 71.5,
+      "above_ema50_pct": 71.38,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-22",
-      "above_ema50_pct": 66.55,
+      "above_ema50_pct": 66.67,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-23",
-      "above_ema50_pct": 70.65,
+      "above_ema50_pct": 70.53,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-24",
-      "above_ema50_pct": 72.71,
+      "above_ema50_pct": 72.58,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-27",
-      "above_ema50_pct": 70.41,
+      "above_ema50_pct": 70.29,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-28",
-      "above_ema50_pct": 71.01,
+      "above_ema50_pct": 70.89,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-29",
-      "above_ema50_pct": 71.62,
+      "above_ema50_pct": 71.5,
       "above_ema200_pct": null
     },
     {
       "date": "2017-03-30",
-      "above_ema50_pct": 75.0,
+      "above_ema50_pct": 74.88,
       "above_ema200_pct": null
     },
     {
@@ -523,12 +513,12 @@
     },
     {
       "date": "2017-04-03",
-      "above_ema50_pct": 83.7,
+      "above_ema50_pct": 83.57,
       "above_ema200_pct": null
     },
     {
       "date": "2017-04-05",
-      "above_ema50_pct": 87.92,
+      "above_ema50_pct": 87.8,
       "above_ema200_pct": null
     },
     {
@@ -538,17 +528,17 @@
     },
     {
       "date": "2017-04-07",
-      "above_ema50_pct": 86.96,
+      "above_ema50_pct": 87.08,
       "above_ema200_pct": null
     },
     {
       "date": "2017-04-10",
-      "above_ema50_pct": 86.11,
+      "above_ema50_pct": 85.99,
       "above_ema200_pct": null
     },
     {
       "date": "2017-04-11",
-      "above_ema50_pct": 86.84,
+      "above_ema50_pct": 86.71,
       "above_ema200_pct": null
     },
     {
@@ -563,12 +553,12 @@
     },
     {
       "date": "2017-04-17",
-      "above_ema50_pct": 83.09,
+      "above_ema50_pct": 82.97,
       "above_ema200_pct": null
     },
     {
       "date": "2017-04-18",
-      "above_ema50_pct": 81.04,
+      "above_ema50_pct": 81.16,
       "above_ema200_pct": null
     },
     {
@@ -583,7 +573,7 @@
     },
     {
       "date": "2017-04-21",
-      "above_ema50_pct": 83.35,
+      "above_ema50_pct": 83.23,
       "above_ema200_pct": null
     },
     {
@@ -593,12 +583,12 @@
     },
     {
       "date": "2017-04-25",
-      "above_ema50_pct": 84.68,
+      "above_ema50_pct": 84.8,
       "above_ema200_pct": null
     },
     {
       "date": "2017-04-26",
-      "above_ema50_pct": 82.87,
+      "above_ema50_pct": 82.99,
       "above_ema200_pct": null
     },
     {
@@ -618,7 +608,7 @@
     },
     {
       "date": "2017-05-03",
-      "above_ema50_pct": 80.22,
+      "above_ema50_pct": 80.34,
       "above_ema200_pct": null
     },
     {
@@ -638,7 +628,7 @@
     },
     {
       "date": "2017-05-09",
-      "above_ema50_pct": 77.44,
+      "above_ema50_pct": 77.56,
       "above_ema200_pct": null
     },
     {
@@ -653,12 +643,12 @@
     },
     {
       "date": "2017-05-12",
-      "above_ema50_pct": 74.58,
+      "above_ema50_pct": 74.82,
       "above_ema200_pct": null
     },
     {
       "date": "2017-05-15",
-      "above_ema50_pct": 76.87,
+      "above_ema50_pct": 76.99,
       "above_ema200_pct": null
     },
     {
@@ -713,17 +703,17 @@
     },
     {
       "date": "2017-05-30",
-      "above_ema50_pct": 48.26,
+      "above_ema50_pct": 48.38,
       "above_ema200_pct": null
     },
     {
       "date": "2017-05-31",
-      "above_ema50_pct": 52.59,
+      "above_ema50_pct": 52.47,
       "above_ema200_pct": null
     },
     {
       "date": "2017-06-01",
-      "above_ema50_pct": 53.73,
+      "above_ema50_pct": 53.85,
       "above_ema200_pct": null
     },
     {
@@ -753,7 +743,7 @@
     },
     {
       "date": "2017-06-09",
-      "above_ema50_pct": 58.87,
+      "above_ema50_pct": 58.75,
       "above_ema200_pct": null
     },
     {
@@ -818,7 +808,7 @@
     },
     {
       "date": "2017-06-29",
-      "above_ema50_pct": 44.79,
+      "above_ema50_pct": 44.67,
       "above_ema200_pct": null
     },
     {
@@ -873,7 +863,7 @@
     },
     {
       "date": "2017-07-14",
-      "above_ema50_pct": 70.85,
+      "above_ema50_pct": 70.73,
       "above_ema200_pct": null
     },
     {
@@ -913,7 +903,7 @@
     },
     {
       "date": "2017-07-26",
-      "above_ema50_pct": 70.88,
+      "above_ema50_pct": 70.76,
       "above_ema200_pct": null
     },
     {
@@ -1013,173 +1003,173 @@
     },
     {
       "date": "2017-08-24",
-      "above_ema50_pct": 41.5,
-      "above_ema200_pct": 58.82
+      "above_ema50_pct": 41.62,
+      "above_ema200_pct": null
     },
     {
       "date": "2017-08-28",
       "above_ema50_pct": 45.18,
-      "above_ema200_pct": 58.82
+      "above_ema200_pct": null
     },
     {
       "date": "2017-08-29",
       "above_ema50_pct": 40.43,
-      "above_ema200_pct": 63.51
+      "above_ema200_pct": 70.0
     },
     {
       "date": "2017-08-30",
       "above_ema50_pct": 48.22,
-      "above_ema200_pct": 66.22
+      "above_ema200_pct": 72.5
     },
     {
       "date": "2017-08-31",
       "above_ema50_pct": 52.61,
-      "above_ema200_pct": 67.57
+      "above_ema200_pct": 75.0
     },
     {
       "date": "2017-09-01",
       "above_ema50_pct": 60.21,
-      "above_ema200_pct": 68.92
+      "above_ema200_pct": 75.0
     },
     {
       "date": "2017-09-04",
       "above_ema50_pct": 55.94,
-      "above_ema200_pct": 69.17
+      "above_ema200_pct": 70.93
     },
     {
       "date": "2017-09-05",
       "above_ema50_pct": 61.45,
-      "above_ema200_pct": 69.17
+      "above_ema200_pct": 70.93
     },
     {
       "date": "2017-09-06",
       "above_ema50_pct": 61.73,
-      "above_ema200_pct": 68.33
+      "above_ema200_pct": 70.93
     },
     {
       "date": "2017-09-07",
       "above_ema50_pct": 64.69,
-      "above_ema200_pct": 69.17
+      "above_ema200_pct": 72.09
     },
     {
       "date": "2017-09-08",
       "above_ema50_pct": 65.28,
-      "above_ema200_pct": 70.83
+      "above_ema200_pct": 73.26
     },
     {
       "date": "2017-09-11",
       "above_ema50_pct": 64.78,
-      "above_ema200_pct": 71.24
+      "above_ema200_pct": 73.11
     },
     {
       "date": "2017-09-12",
       "above_ema50_pct": 67.61,
-      "above_ema200_pct": 74.51
+      "above_ema200_pct": 75.63
     },
     {
       "date": "2017-09-13",
       "above_ema50_pct": 65.88,
-      "above_ema200_pct": 71.24
+      "above_ema200_pct": 73.11
     },
     {
       "date": "2017-09-14",
       "above_ema50_pct": 66.94,
-      "above_ema200_pct": 71.9
+      "above_ema200_pct": 73.95
     },
     {
       "date": "2017-09-15",
       "above_ema50_pct": 67.18,
-      "above_ema200_pct": 72.55
+      "above_ema200_pct": 74.79
     },
     {
       "date": "2017-09-18",
       "above_ema50_pct": 70.6,
-      "above_ema200_pct": 73.82
+      "above_ema200_pct": 75.8
     },
     {
       "date": "2017-09-19",
       "above_ema50_pct": 71.78,
-      "above_ema200_pct": 75.39
+      "above_ema200_pct": 77.71
     },
     {
       "date": "2017-09-20",
       "above_ema50_pct": 71.7,
-      "above_ema200_pct": 75.39
+      "above_ema200_pct": 77.71
     },
     {
       "date": "2017-09-21",
       "above_ema50_pct": 68.87,
-      "above_ema200_pct": 77.49
+      "above_ema200_pct": 80.25
     },
     {
       "date": "2017-09-22",
       "above_ema50_pct": 52.36,
-      "above_ema200_pct": 73.3
+      "above_ema200_pct": 75.8
     },
     {
       "date": "2017-09-25",
       "above_ema50_pct": 42.57,
-      "above_ema200_pct": 64.78
+      "above_ema200_pct": 65.82
     },
     {
       "date": "2017-09-26",
       "above_ema50_pct": 45.87,
-      "above_ema200_pct": 68.05
+      "above_ema200_pct": 68.97
     },
     {
       "date": "2017-09-27",
       "above_ema50_pct": 35.5,
-      "above_ema200_pct": 59.15
+      "above_ema200_pct": 59.56
     },
     {
       "date": "2017-09-28",
       "above_ema50_pct": 40.8,
-      "above_ema200_pct": 64.4
+      "above_ema200_pct": 65.31
     },
     {
       "date": "2017-09-29",
       "above_ema50_pct": 46.64,
-      "above_ema200_pct": 66.51
+      "above_ema200_pct": 67.35
     },
     {
       "date": "2017-10-03",
       "above_ema50_pct": 49.47,
-      "above_ema200_pct": 66.46
+      "above_ema200_pct": 67.2
     },
     {
       "date": "2017-10-04",
       "above_ema50_pct": 51.53,
-      "above_ema200_pct": 67.19
+      "above_ema200_pct": 67.92
     },
     {
       "date": "2017-10-05",
       "above_ema50_pct": 55.11,
-      "above_ema200_pct": 67.96
+      "above_ema200_pct": 68.67
     },
     {
       "date": "2017-10-06",
       "above_ema50_pct": 62.16,
-      "above_ema200_pct": 70.63
+      "above_ema200_pct": 71.22
     },
     {
       "date": "2017-10-09",
       "above_ema50_pct": 64.32,
-      "above_ema200_pct": 70.63
+      "above_ema200_pct": 70.91
     },
     {
       "date": "2017-10-10",
       "above_ema50_pct": 66.55,
-      "above_ema200_pct": 71.97
+      "above_ema200_pct": 72.3
     },
     {
       "date": "2017-10-11",
       "above_ema50_pct": 61.15,
-      "above_ema200_pct": 69.8
+      "above_ema200_pct": 70.14
     },
     {
       "date": "2017-10-12",
       "above_ema50_pct": 65.26,
-      "above_ema200_pct": 71.46
+      "above_ema200_pct": 71.73
     },
     {
       "date": "2017-10-13",
@@ -1189,12 +1179,12 @@
     {
       "date": "2017-10-16",
       "above_ema50_pct": 66.2,
-      "above_ema200_pct": 72.19
+      "above_ema200_pct": 72.07
     },
     {
       "date": "2017-10-17",
       "above_ema50_pct": 67.02,
-      "above_ema200_pct": 72.91
+      "above_ema200_pct": 72.79
     },
     {
       "date": "2017-10-18",
@@ -1219,27 +1209,27 @@
     {
       "date": "2017-10-25",
       "above_ema50_pct": 70.18,
-      "above_ema200_pct": 77.17
+      "above_ema200_pct": 76.93
     },
     {
       "date": "2017-10-26",
       "above_ema50_pct": 72.16,
-      "above_ema200_pct": 77.17
+      "above_ema200_pct": 77.05
     },
     {
       "date": "2017-10-27",
       "above_ema50_pct": 73.1,
-      "above_ema200_pct": 78.02
+      "above_ema200_pct": 77.9
     },
     {
       "date": "2017-10-30",
       "above_ema50_pct": 78.25,
-      "above_ema200_pct": 79.95
+      "above_ema200_pct": 80.07
     },
     {
       "date": "2017-10-31",
       "above_ema50_pct": 78.95,
-      "above_ema200_pct": 79.95
+      "above_ema200_pct": 80.07
     },
     {
       "date": "2017-11-01",
@@ -1249,17 +1239,17 @@
     {
       "date": "2017-11-02",
       "above_ema50_pct": 81.29,
-      "above_ema200_pct": 81.04
+      "above_ema200_pct": 80.92
     },
     {
       "date": "2017-11-03",
       "above_ema50_pct": 81.05,
-      "above_ema200_pct": 82.0
+      "above_ema200_pct": 81.76
     },
     {
       "date": "2017-11-06",
       "above_ema50_pct": 80.96,
-      "above_ema200_pct": 82.61
+      "above_ema200_pct": 82.37
     },
     {
       "date": "2017-11-07",
@@ -1294,27 +1284,27 @@
     {
       "date": "2017-11-15",
       "above_ema50_pct": 52.16,
-      "above_ema200_pct": 72.95
+      "above_ema200_pct": 72.83
     },
     {
       "date": "2017-11-16",
       "above_ema50_pct": 57.29,
-      "above_ema200_pct": 75.24
+      "above_ema200_pct": 75.12
     },
     {
       "date": "2017-11-17",
       "above_ema50_pct": 63.83,
-      "above_ema200_pct": 75.6
+      "above_ema200_pct": 75.36
     },
     {
       "date": "2017-11-20",
       "above_ema50_pct": 67.6,
-      "above_ema200_pct": 77.66
+      "above_ema200_pct": 77.42
     },
     {
       "date": "2017-11-21",
       "above_ema50_pct": 69.81,
-      "above_ema200_pct": 78.14
+      "above_ema200_pct": 77.9
     },
     {
       "date": "2017-11-22",
@@ -1324,12 +1314,12 @@
     {
       "date": "2017-11-23",
       "above_ema50_pct": 72.73,
-      "above_ema200_pct": 79.13
+      "above_ema200_pct": 79.01
     },
     {
       "date": "2017-11-24",
       "above_ema50_pct": 74.71,
-      "above_ema200_pct": 80.22
+      "above_ema200_pct": 80.1
     },
     {
       "date": "2017-11-27",
@@ -1349,22 +1339,22 @@
     {
       "date": "2017-11-30",
       "above_ema50_pct": 72.64,
-      "above_ema200_pct": 79.49
+      "above_ema200_pct": 79.37
     },
     {
       "date": "2017-12-01",
       "above_ema50_pct": 68.14,
-      "above_ema200_pct": 78.77
+      "above_ema200_pct": 78.53
     },
     {
       "date": "2017-12-04",
       "above_ema50_pct": 64.65,
-      "above_ema200_pct": 78.29
+      "above_ema200_pct": 78.05
     },
     {
       "date": "2017-12-05",
       "above_ema50_pct": 62.37,
-      "above_ema200_pct": 77.44
+      "above_ema200_pct": 77.32
     },
     {
       "date": "2017-12-06",
@@ -1384,7 +1374,7 @@
     {
       "date": "2017-12-11",
       "above_ema50_pct": 70.3,
-      "above_ema200_pct": 79.98
+      "above_ema200_pct": 79.86
     },
     {
       "date": "2017-12-12",
@@ -1399,7 +1389,7 @@
     {
       "date": "2017-12-14",
       "above_ema50_pct": 59.31,
-      "above_ema200_pct": 76.96
+      "above_ema200_pct": 76.84
     },
     {
       "date": "2017-12-15",
@@ -1409,7 +1399,7 @@
     {
       "date": "2017-12-18",
       "above_ema50_pct": 65.78,
-      "above_ema200_pct": 78.31
+      "above_ema200_pct": 78.19
     },
     {
       "date": "2017-12-19",
@@ -1419,12 +1409,12 @@
     {
       "date": "2017-12-20",
       "above_ema50_pct": 78.84,
-      "above_ema200_pct": 83.13
+      "above_ema200_pct": 82.89
     },
     {
       "date": "2017-12-21",
       "above_ema50_pct": 83.83,
-      "above_ema200_pct": 84.58
+      "above_ema200_pct": 84.46
     },
     {
       "date": "2017-12-22",
@@ -1434,22 +1424,22 @@
     {
       "date": "2017-12-26",
       "above_ema50_pct": 87.1,
-      "above_ema200_pct": 86.87
+      "above_ema200_pct": 86.75
     },
     {
       "date": "2017-12-27",
       "above_ema50_pct": 85.39,
-      "above_ema200_pct": 87.23
+      "above_ema200_pct": 87.11
     },
     {
       "date": "2017-12-28",
       "above_ema50_pct": 82.76,
-      "above_ema200_pct": 86.27
+      "above_ema200_pct": 86.14
     },
     {
       "date": "2017-12-29",
       "above_ema50_pct": 84.71,
-      "above_ema200_pct": 86.87
+      "above_ema200_pct": 86.75
     },
     {
       "date": "2018-01-01",
@@ -1459,27 +1449,27 @@
     {
       "date": "2018-01-02",
       "above_ema50_pct": 82.8,
-      "above_ema200_pct": 86.76
+      "above_ema200_pct": 86.64
     },
     {
       "date": "2018-01-03",
       "above_ema50_pct": 84.42,
-      "above_ema200_pct": 87.61
+      "above_ema200_pct": 87.48
     },
     {
       "date": "2018-01-04",
       "above_ema50_pct": 86.94,
-      "above_ema200_pct": 89.29
+      "above_ema200_pct": 89.17
     },
     {
       "date": "2018-01-05",
       "above_ema50_pct": 89.12,
-      "above_ema200_pct": 89.54
+      "above_ema200_pct": 89.42
     },
     {
       "date": "2018-01-08",
       "above_ema50_pct": 90.26,
-      "above_ema200_pct": 90.02
+      "above_ema200_pct": 89.9
     },
     {
       "date": "2018-01-09",
@@ -1514,7 +1504,7 @@
     {
       "date": "2018-01-17",
       "above_ema50_pct": 77.83,
-      "above_ema200_pct": 88.01
+      "above_ema200_pct": 87.89
     },
     {
       "date": "2018-01-18",
@@ -1529,12 +1519,12 @@
     {
       "date": "2018-01-22",
       "above_ema50_pct": 70.35,
-      "above_ema200_pct": 85.97
+      "above_ema200_pct": 85.73
     },
     {
       "date": "2018-01-23",
       "above_ema50_pct": 70.81,
-      "above_ema200_pct": 85.37
+      "above_ema200_pct": 85.25
     },
     {
       "date": "2018-01-24",
@@ -1544,7 +1534,7 @@
     {
       "date": "2018-01-25",
       "above_ema50_pct": 59.45,
-      "above_ema200_pct": 82.63
+      "above_ema200_pct": 82.51
     },
     {
       "date": "2018-01-29",
@@ -1564,12 +1554,12 @@
     {
       "date": "2018-02-01",
       "above_ema50_pct": 39.7,
-      "above_ema200_pct": 76.05
+      "above_ema200_pct": 75.93
     },
     {
       "date": "2018-02-02",
       "above_ema50_pct": 20.71,
-      "above_ema200_pct": 64.31
+      "above_ema200_pct": 64.43
     },
     {
       "date": "2018-02-05",
@@ -1579,7 +1569,7 @@
     {
       "date": "2018-02-06",
       "above_ema50_pct": 14.56,
-      "above_ema200_pct": 56.58
+      "above_ema200_pct": 56.46
     },
     {
       "date": "2018-02-07",
@@ -1589,12 +1579,12 @@
     {
       "date": "2018-02-08",
       "above_ema50_pct": 30.94,
-      "above_ema200_pct": 68.3
+      "above_ema200_pct": 68.18
     },
     {
       "date": "2018-02-09",
       "above_ema50_pct": 31.17,
-      "above_ema200_pct": 66.99
+      "above_ema200_pct": 66.87
     },
     {
       "date": "2018-02-12",
@@ -1604,17 +1594,17 @@
     {
       "date": "2018-02-14",
       "above_ema50_pct": 41.93,
-      "above_ema200_pct": 71.92
+      "above_ema200_pct": 71.8
     },
     {
       "date": "2018-02-15",
       "above_ema50_pct": 36.36,
-      "above_ema200_pct": 68.7
+      "above_ema200_pct": 68.58
     },
     {
       "date": "2018-02-16",
       "above_ema50_pct": 29.09,
-      "above_ema200_pct": 63.92
+      "above_ema200_pct": 64.04
     },
     {
       "date": "2018-02-19",
@@ -1639,7 +1629,7 @@
     {
       "date": "2018-02-23",
       "above_ema50_pct": 28.6,
-      "above_ema200_pct": 62.65
+      "above_ema200_pct": 62.53
     },
     {
       "date": "2018-02-26",
@@ -1654,22 +1644,22 @@
     {
       "date": "2018-02-28",
       "above_ema50_pct": 32.77,
-      "above_ema200_pct": 62.29
+      "above_ema200_pct": 62.17
     },
     {
       "date": "2018-03-01",
       "above_ema50_pct": 32.88,
-      "above_ema200_pct": 62.17
+      "above_ema200_pct": 62.05
     },
     {
       "date": "2018-03-05",
       "above_ema50_pct": 27.1,
-      "above_ema200_pct": 57.52
+      "above_ema200_pct": 57.4
     },
     {
       "date": "2018-03-06",
       "above_ema50_pct": 21.66,
-      "above_ema200_pct": 54.77
+      "above_ema200_pct": 54.65
     },
     {
       "date": "2018-03-07",
@@ -1694,7 +1684,7 @@
     {
       "date": "2018-03-13",
       "above_ema50_pct": 23.78,
-      "above_ema200_pct": 52.09
+      "above_ema200_pct": 51.97
     },
     {
       "date": "2018-03-14",
@@ -1714,7 +1704,7 @@
     {
       "date": "2018-03-19",
       "above_ema50_pct": 16.31,
-      "above_ema200_pct": 45.48
+      "above_ema200_pct": 45.6
     },
     {
       "date": "2018-03-20",
@@ -1724,7 +1714,7 @@
     {
       "date": "2018-03-21",
       "above_ema50_pct": 17.67,
-      "above_ema200_pct": 45.36
+      "above_ema200_pct": 45.24
     },
     {
       "date": "2018-03-22",
@@ -1739,12 +1729,12 @@
     {
       "date": "2018-03-26",
       "above_ema50_pct": 15.63,
-      "above_ema200_pct": 40.43
+      "above_ema200_pct": 40.31
     },
     {
       "date": "2018-03-27",
       "above_ema50_pct": 20.84,
-      "above_ema200_pct": 43.88
+      "above_ema200_pct": 43.76
     },
     {
       "date": "2018-03-28",
@@ -1759,7 +1749,7 @@
     {
       "date": "2018-04-03",
       "above_ema50_pct": 37.03,
-      "above_ema200_pct": 51.96
+      "above_ema200_pct": 51.84
     },
     {
       "date": "2018-04-04",
@@ -1769,12 +1759,12 @@
     {
       "date": "2018-04-05",
       "above_ema50_pct": 45.41,
-      "above_ema200_pct": 55.77
+      "above_ema200_pct": 55.53
     },
     {
       "date": "2018-04-06",
       "above_ema50_pct": 48.98,
-      "above_ema200_pct": 56.84
+      "above_ema200_pct": 56.72
     },
     {
       "date": "2018-04-09",
@@ -1784,12 +1774,12 @@
     {
       "date": "2018-04-10",
       "above_ema50_pct": 51.81,
-      "above_ema200_pct": 58.55
+      "above_ema200_pct": 58.31
     },
     {
       "date": "2018-04-11",
       "above_ema50_pct": 49.77,
-      "above_ema200_pct": 58.08
+      "above_ema200_pct": 57.96
     },
     {
       "date": "2018-04-12",
@@ -1804,7 +1794,7 @@
     {
       "date": "2018-04-16",
       "above_ema50_pct": 52.03,
-      "above_ema200_pct": 59.48
+      "above_ema200_pct": 59.36
     },
     {
       "date": "2018-04-17",
@@ -1814,12 +1804,12 @@
     {
       "date": "2018-04-18",
       "above_ema50_pct": 51.58,
-      "above_ema200_pct": 59.83
+      "above_ema200_pct": 59.72
     },
     {
       "date": "2018-04-19",
       "above_ema50_pct": 57.34,
-      "above_ema200_pct": 61.94
+      "above_ema200_pct": 61.82
     },
     {
       "date": "2018-04-20",
@@ -1829,12 +1819,12 @@
     {
       "date": "2018-04-23",
       "above_ema50_pct": 58.17,
-      "above_ema200_pct": 61.98
+      "above_ema200_pct": 62.1
     },
     {
       "date": "2018-04-24",
       "above_ema50_pct": 58.0,
-      "above_ema200_pct": 61.87
+      "above_ema200_pct": 61.63
     },
     {
       "date": "2018-04-25",
@@ -1844,7 +1834,7 @@
     {
       "date": "2018-04-26",
       "above_ema50_pct": 52.82,
-      "above_ema200_pct": 58.21
+      "above_ema200_pct": 58.09
     },
     {
       "date": "2018-04-27",
@@ -1859,7 +1849,7 @@
     {
       "date": "2018-05-02",
       "above_ema50_pct": 50.56,
-      "above_ema200_pct": 57.08
+      "above_ema200_pct": 57.19
     },
     {
       "date": "2018-05-03",
@@ -1869,7 +1859,7 @@
     {
       "date": "2018-05-04",
       "above_ema50_pct": 42.0,
-      "above_ema200_pct": 53.66
+      "above_ema200_pct": 53.54
     },
     {
       "date": "2018-05-07",
@@ -1944,7 +1934,7 @@
     {
       "date": "2018-05-25",
       "above_ema50_pct": 24.69,
-      "above_ema200_pct": 41.67
+      "above_ema200_pct": 41.43
     },
     {
       "date": "2018-05-28",
@@ -1954,17 +1944,17 @@
     {
       "date": "2018-05-29",
       "above_ema50_pct": 31.54,
-      "above_ema200_pct": 44.08
+      "above_ema200_pct": 43.96
     },
     {
       "date": "2018-05-30",
       "above_ema50_pct": 31.54,
-      "above_ema200_pct": 44.55
+      "above_ema200_pct": 44.2
     },
     {
       "date": "2018-05-31",
       "above_ema50_pct": 29.97,
-      "above_ema200_pct": 42.51
+      "above_ema200_pct": 42.39
     },
     {
       "date": "2018-06-01",
@@ -1979,7 +1969,7 @@
     {
       "date": "2018-06-05",
       "above_ema50_pct": 12.99,
-      "above_ema200_pct": 27.6
+      "above_ema200_pct": 27.72
     },
     {
       "date": "2018-06-06",
@@ -1989,12 +1979,12 @@
     {
       "date": "2018-06-07",
       "above_ema50_pct": 24.8,
-      "above_ema200_pct": 37.31
+      "above_ema200_pct": 37.19
     },
     {
       "date": "2018-06-08",
       "above_ema50_pct": 26.7,
-      "above_ema200_pct": 37.43
+      "above_ema200_pct": 37.54
     },
     {
       "date": "2018-06-11",
@@ -2044,12 +2034,12 @@
     {
       "date": "2018-06-22",
       "above_ema50_pct": 21.67,
-      "above_ema200_pct": 32.56
+      "above_ema200_pct": 32.32
     },
     {
       "date": "2018-06-25",
       "above_ema50_pct": 19.67,
-      "above_ema200_pct": 30.81
+      "above_ema200_pct": 30.69
     },
     {
       "date": "2018-06-26",
@@ -2084,7 +2074,7 @@
     {
       "date": "2018-07-04",
       "above_ema50_pct": 18.0,
-      "above_ema200_pct": 26.81
+      "above_ema200_pct": 26.69
     },
     {
       "date": "2018-07-05",
@@ -2094,7 +2084,7 @@
     {
       "date": "2018-07-06",
       "above_ema50_pct": 18.11,
-      "above_ema200_pct": 27.01
+      "above_ema200_pct": 26.89
     },
     {
       "date": "2018-07-09",
@@ -2204,7 +2194,7 @@
     {
       "date": "2018-08-07",
       "above_ema50_pct": 56.18,
-      "above_ema200_pct": 38.19
+      "above_ema200_pct": 38.07
     },
     {
       "date": "2018-08-08",
@@ -2219,7 +2209,7 @@
     {
       "date": "2018-08-10",
       "above_ema50_pct": 50.44,
-      "above_ema200_pct": 35.97
+      "above_ema200_pct": 35.85
     },
     {
       "date": "2018-08-13",
@@ -2234,7 +2224,7 @@
     {
       "date": "2018-08-16",
       "above_ema50_pct": 43.05,
-      "above_ema200_pct": 33.79
+      "above_ema200_pct": 33.68
     },
     {
       "date": "2018-08-17",
@@ -2299,7 +2289,7 @@
     {
       "date": "2018-09-05",
       "above_ema50_pct": 41.3,
-      "above_ema200_pct": 38.11
+      "above_ema200_pct": 38.0
     },
     {
       "date": "2018-09-06",
@@ -2339,7 +2329,7 @@
     {
       "date": "2018-09-18",
       "above_ema50_pct": 39.63,
-      "above_ema200_pct": 36.97
+      "above_ema200_pct": 36.86
     },
     {
       "date": "2018-09-19",
@@ -2349,7 +2339,7 @@
     {
       "date": "2018-09-21",
       "above_ema50_pct": 25.66,
-      "above_ema200_pct": 30.57
+      "above_ema200_pct": 30.68
     },
     {
       "date": "2018-09-24",
@@ -2369,7 +2359,7 @@
     {
       "date": "2018-09-27",
       "above_ema50_pct": 15.02,
-      "above_ema200_pct": 23.86
+      "above_ema200_pct": 23.75
     },
     {
       "date": "2018-09-28",
@@ -2439,7 +2429,7 @@
     {
       "date": "2018-10-19",
       "above_ema50_pct": 10.53,
-      "above_ema200_pct": 16.42
+      "above_ema200_pct": 16.31
     },
     {
       "date": "2018-10-22",
@@ -2704,7 +2694,7 @@
     {
       "date": "2019-01-07",
       "above_ema50_pct": 47.07,
-      "above_ema200_pct": 28.84
+      "above_ema200_pct": 28.73
     },
     {
       "date": "2019-01-08",
@@ -2934,7 +2924,7 @@
     {
       "date": "2019-03-14",
       "above_ema50_pct": 77.03,
-      "above_ema200_pct": 40.2
+      "above_ema200_pct": 40.31
     },
     {
       "date": "2019-03-15",
@@ -2979,7 +2969,7 @@
     {
       "date": "2019-03-28",
       "above_ema50_pct": 64.03,
-      "above_ema200_pct": 39.18
+      "above_ema200_pct": 39.29
     },
     {
       "date": "2019-04-01",
@@ -2994,7 +2984,7 @@
     {
       "date": "2019-04-03",
       "above_ema50_pct": 68.91,
-      "above_ema200_pct": 43.16
+      "above_ema200_pct": 43.05
     },
     {
       "date": "2019-04-04",
@@ -3009,7 +2999,7 @@
     {
       "date": "2019-04-08",
       "above_ema50_pct": 66.96,
-      "above_ema200_pct": 42.34
+      "above_ema200_pct": 42.23
     },
     {
       "date": "2019-04-09",
@@ -3124,7 +3114,7 @@
     {
       "date": "2019-05-15",
       "above_ema50_pct": 17.62,
-      "above_ema200_pct": 22.15
+      "above_ema200_pct": 22.04
     },
     {
       "date": "2019-05-16",
@@ -3249,7 +3239,7 @@
     {
       "date": "2019-06-20",
       "above_ema50_pct": 28.42,
-      "above_ema200_pct": 29.32
+      "above_ema200_pct": 29.21
     },
     {
       "date": "2019-06-21",
@@ -3294,7 +3284,7 @@
     {
       "date": "2019-07-03",
       "above_ema50_pct": 41.16,
-      "above_ema200_pct": 35.74
+      "above_ema200_pct": 35.63
     },
     {
       "date": "2019-07-04",
@@ -12382,19 +12372,14 @@
       "above_ema200_pct": 41.36
     },
     {
-      "date": "2026-11-08",
-      "above_ema50_pct": 46.88,
-      "above_ema200_pct": 47.54
-    },
-    {
       "date": "2026-11-09",
-      "above_ema50_pct": 43.36,
+      "above_ema50_pct": 43.43,
       "above_ema200_pct": 43.91
     },
     {
       "date": "2026-11-11",
-      "above_ema50_pct": 51.63,
-      "above_ema200_pct": 46.77
+      "above_ema50_pct": 51.83,
+      "above_ema200_pct": 46.84
     },
     {
       "date": "2026-11-12",
@@ -12404,11 +12389,11 @@
     {
       "date": "2026-11-13",
       "above_ema50_pct": 51.7,
-      "above_ema200_pct": 46.57
+      "above_ema200_pct": 46.63
     },
     {
       "date": "2026-11-16",
-      "above_ema50_pct": 44.16,
+      "above_ema50_pct": 44.23,
       "above_ema200_pct": 43.82
     },
     {
@@ -12429,7 +12414,7 @@
     {
       "date": "2026-11-20",
       "above_ema50_pct": 41.43,
-      "above_ema200_pct": 42.9
+      "above_ema200_pct": 42.96
     },
     {
       "date": "2026-11-23",
@@ -12443,18 +12428,18 @@
     },
     {
       "date": "2026-11-26",
-      "above_ema50_pct": 38.18,
+      "above_ema50_pct": 38.25,
       "above_ema200_pct": 41.52
     },
     {
       "date": "2026-11-27",
-      "above_ema50_pct": 40.39,
+      "above_ema50_pct": 40.45,
       "above_ema200_pct": 42.0
     },
     {
       "date": "2026-11-30",
       "above_ema50_pct": 43.86,
-      "above_ema200_pct": 44.13
+      "above_ema200_pct": 44.06
     },
     {
       "date": "2026-12-01",
@@ -12473,12 +12458,12 @@
     },
     {
       "date": "2026-12-04",
-      "above_ema50_pct": 42.72,
+      "above_ema50_pct": 42.79,
       "above_ema200_pct": 42.62
     },
     {
       "date": "2026-12-07",
-      "above_ema50_pct": 43.39,
+      "above_ema50_pct": 43.46,
       "above_ema200_pct": 43.38
     },
     {
@@ -12503,7 +12488,7 @@
     },
     {
       "date": "2026-12-14",
-      "above_ema50_pct": 40.79,
+      "above_ema50_pct": 40.72,
       "above_ema200_pct": 41.44
     },
     {
@@ -12518,18 +12503,18 @@
     },
     {
       "date": "2026-12-17",
-      "above_ema50_pct": 37.01,
+      "above_ema50_pct": 37.07,
       "above_ema200_pct": 40.51
     },
     {
       "date": "2026-12-18",
-      "above_ema50_pct": 37.94,
+      "above_ema50_pct": 38.01,
       "above_ema200_pct": 40.37
     },
     {
       "date": "2026-12-21",
       "above_ema50_pct": 34.6,
-      "above_ema200_pct": 37.42
+      "above_ema200_pct": 37.49
     },
     {
       "date": "2026-12-22",
@@ -12543,8 +12528,8 @@
     },
     {
       "date": "2026-12-24",
-      "above_ema50_pct": 30.0,
-      "above_ema200_pct": 35.17
+      "above_ema50_pct": 30.13,
+      "above_ema200_pct": 35.46
     }
   ]
 }
